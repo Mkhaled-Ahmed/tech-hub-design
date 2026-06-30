@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Tech Hub</title>
+  <meta name="description" content="Tech Hub services include IT consulting, cloud infrastructure, managed IT, outsourcing, data analytics, and enterprise integration." />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            ink: "#0c2d25",
+            deep: "#002b22",
+            mint: "#c9f269",
+            soft: "#f7f7f2",
+            line: "#e8ebe3"
+          },
+          fontFamily: {
+            display: ["Inter", "ui-sans-serif", "system-ui", "Arial"],
+            body: ["Inter", "ui-sans-serif", "system-ui", "Arial"]
+          },
+          boxShadow: {
+            soft: "0 18px 45px rgba(13, 45, 37, .08)",
+            card: "0 16px 40px rgba(0, 0, 0, .06)"
+          }
+        }
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --deep: #002b22;
+      --ink: #0c2d25;
+      --mint: #c9f269;
+      --muted: #6c7772;
+      --soft: #f7f7f2;
+      --line: #e8ebe3;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background: #ffffff;
+    }
+
+    .container-shell {
+      width: min(1120px, calc(100% - 40px));
+      margin-inline: auto;
+    }
+
+    .topbar {
+      background:
+        linear-gradient(90deg, rgba(201, 242, 105, .08), transparent 52%),
+        #0c372d;
+      color: rgba(255,255,255,.82);
+      font-size: 13px;
+    }
+
+    .nav-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 800;
+      color: #111f1a;
+      transition: color .2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: #75a90f;
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -9px;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--mint);
+      transition: width .2s ease;
+    }
+
+    .nav-link:hover::after,
+    .nav-link.active::after {
+      width: 100%;
+    }
+
+    .btn-dark {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      border-radius: 999px;
+      background: var(--deep);
+      color: white;
+      min-height: 46px;
+      padding: 0 24px;
+      font-size: 14px;
+      font-weight: 900;
+      transition: transform .25s ease, background .25s ease, box-shadow .25s ease;
+      box-shadow: 0 16px 28px rgba(0, 43, 34, .12);
+    }
+
+    .btn-dark:hover {
+      transform: translateY(-2px);
+      background: #064636;
+      box-shadow: 0 20px 35px rgba(0, 43, 34, .18);
+    }
+
+    .hero {
+      min-height: 405px;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(rgba(0, 39, 31, .68), rgba(0, 39, 31, .68)),
+        url("https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1800&q=80") center / cover no-repeat;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 20% 20%, rgba(201, 242, 105, .14), transparent 30%);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      transform: translateY(6px);
+    }
+
+    .service-card {
+      border: 1px solid rgba(232, 235, 227, .95);
+      border-radius: 8px;
+      background: white;
+      overflow: hidden;
+      box-shadow: var(--card);
+      transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(201, 242, 105, .9);
+      box-shadow: 0 24px 60px rgba(0, 43, 34, .12);
+    }
+
+    .service-card__title {
+      background: #f6f6f0;
+      border-radius: 7px;
+      margin: 14px 14px 0;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 18px;
+      font-size: 20px;
+      font-weight: 900;
+      letter-spacing: -.03em;
+    }
+
+    .play {
+      width: 0;
+      height: 0;
+      border-top: 8px solid transparent;
+      border-bottom: 8px solid transparent;
+      border-left: 13px solid #0f7e18;
+      filter: drop-shadow(4px 0 0 rgba(201, 242, 105, .72));
+      flex: 0 0 auto;
+    }
+
+    .card-image-wrap {
+      position: relative;
+      margin: 18px 20px 20px;
+      overflow: hidden;
+      border-radius: 7px;
+      min-height: 178px;
+    }
+
+    .card-image-wrap img {
+      width: 100%;
+      height: 178px;
+      object-fit: cover;
+      transition: transform .35s ease;
+    }
+
+    .service-card:hover .card-image-wrap img {
+      transform: scale(1.06);
+    }
+
+    .icon-badge {
+      position: absolute;
+      right: 17px;
+      bottom: 0;
+      width: 62px;
+      height: 62px;
+      border-radius: 2px;
+      background: var(--mint);
+      display: grid;
+      place-items: center;
+      color: var(--deep);
+      box-shadow: 0 13px 24px rgba(0, 43, 34, .16);
+    }
+
+    .read-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      font-weight: 900;
+      color: var(--ink);
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    .read-more::after {
+      content: "";
+      position: absolute;
+      left: 20px;
+      bottom: 0;
+      width: 30px;
+      height: 3px;
+      border-radius: 99px;
+      background: var(--mint);
+      transition: width .2s ease;
+    }
+
+    .read-more:hover::after {
+      width: calc(100% - 20px);
+    }
+
+    .pagination-btn {
+      width: 48px;
+      height: 48px;
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      font-weight: 800;
+      color: var(--ink);
+      background: white;
+    }
+
+    .pagination-btn.active {
+      background: var(--deep);
+      color: white;
+      border-color: var(--deep);
+    }
+
+    .footer {
+      background: var(--deep);
+      color: rgba(255,255,255,.68);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .footer::before {
+      content: "";
+      position: absolute;
+      inset: auto auto 0 0;
+      width: 520px;
+      height: 520px;
+      transform: translate(-35%, 22%);
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(201, 242, 105, .12), transparent 64%);
+      pointer-events: none;
+    }
+
+    .footer-link {
+      color: rgba(255,255,255,.62);
+      font-size: 14px;
+      display: block;
+      padding-block: 7px;
+      transition: color .2s ease, transform .2s ease;
+    }
+
+    .footer-link:hover {
+      color: var(--mint);
+      transform: translateX(4px);
+    }
+
+    .circle-demo {
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: white;
+      color: var(--deep);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-weight: 900;
+      line-height: 1.25;
+      box-shadow: 0 20px 45px rgba(0,0,0,.12);
+    }
+
+    .back-top {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      border: 1px solid var(--mint);
+      color: var(--mint);
+    }
+
+    .mobile-menu {
+      display: none;
+    }
+
+    .mobile-menu.open {
+      display: block;
+    }
+
+    @media (max-width: 991px) {
+      .desktop-nav,
+      .desktop-actions {
+        display: none;
+      }
+
+      .hero {
+        min-height: 315px;
+      }
+
+      .service-card__title {
+        font-size: 18px;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container-shell {
+        width: min(100% - 26px, 1120px);
+      }
+
+      .topbar {
+        display: none;
+      }
+
+      .hero h1 {
+        font-size: 42px;
+      }
+
+      .card-image-wrap img {
+        height: 210px;
+      }
+
+      .footer-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  
+
+    /* responsive-nav-guard */
+    @media (max-width: 1535px) {
+      .desktop-actions { display: none !important; }
+    }
+
+    @media (max-width: 1279px) {
+      .desktop-nav,
+      .desktop-actions,
+      .nav-links,
+      .nav-actions { display: none !important; }
+
+      #menuButton,
+      #menuBtn { display: grid !important; }
+    }
+
+    @media (min-width: 1280px) {
+      #menuButton,
+      #menuBtn { display: none !important; }
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+  <!-- Top Bar -->
+  <header>
+    <div class="topbar">
+      <div class="container-shell flex min-h-[45px] items-center justify-between gap-6">
+        <div class="flex flex-wrap items-center gap-9">
+          <span class="inline-flex items-center gap-2"><i data-lucide="map-pin" class="h-4 w-4 text-mint"></i> 3 Road 262 New Maadi, Gazeyer Sqr, Cairo-Egypt</span>
+          <span class="inline-flex items-center gap-2"><i data-lucide="phone-call" class="h-4 w-4 text-mint"></i> 02 25165746</span>
+          <span class="inline-flex items-center gap-2"><i data-lucide="mail" class="h-4 w-4 text-mint"></i> info@tech-hub.tech</span>
+          <span class="inline-flex items-center gap-2"><i data-lucide="message-circle" class="h-4 w-4 text-mint"></i> Live Chat</span>
+        </div>
+        <p class="hidden font-semibold text-white/85 xl:block">IBM Platinum Partner in Egypt and Red Hat Advanced Business Partner.</p>
+      </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="bg-white">
+      <div class="container-shell flex min-h-[88px] items-center justify-between gap-6">
+        <a href="index.html" class="flex items-center gap-3">
+          <span class="relative inline-grid h-9 w-9 place-items-center">
+            <span class="absolute left-0 top-0 h-4 w-4 rounded-[3px] border-[5px] border-mint"></span>
+            <span class="absolute bottom-0 right-0 h-4 w-4 rounded-[3px] border-[5px] border-[#2b5a49]"></span>
+          </span>
+          <span class="text-[28px] font-black tracking-[-.04em] text-ink">Tech<span class="text-[#8fbd21]">Hub</span></span>
+        </a>
+
+        <div class="desktop-nav flex items-center gap-9 text-[14px]">
+          <a href="index.html" class="nav-link">Home <i data-lucide="chevron-right" class="h-3 w-3"></i></a>
+          <a href="about.html" class="nav-link">About <i data-lucide="chevron-right" class="h-3 w-3"></i></a>
+          <a href="solutions.html" class="nav-link">Solutions <i data-lucide="chevron-right" class="h-3 w-3"></i></a>
+          <a href="services.html" class="nav-link active">Service <i data-lucide="chevron-down" class="h-3 w-3"></i></a>
+          <a href="industries.html" class="nav-link">Industries <i data-lucide="chevron-right" class="h-3 w-3"></i></a>
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+
+        <div class="desktop-actions flex items-center gap-4">
+          <button class="inline-flex h-42 min-h-[42px] items-center gap-2 rounded-full border border-line px-4 text-sm font-bold">
+            EN En
+          </button>
+          <a class="btn-dark min-h-[42px] px-6" href="contact.html">Get Started</a>
+          <button class="grid h-[46px] w-[46px] place-items-center rounded-full border border-line">
+            <i data-lucide="layout-grid" class="h-5 w-5 text-ink"></i>
+          </button>
+        </div>
+
+        <button id="menuButton" class="grid h-11 w-11 place-items-center rounded-full border border-line lg:hidden" type="button" aria-label="Open menu">
+          <i data-lucide="menu" class="h-5 w-5"></i>
+        </button>
+      </div>
+
+      <div id="mobileMenu" class="mobile-menu border-t border-line bg-white lg:hidden">
+        <div class="container-shell grid gap-3 py-5 text-sm font-bold">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="solutions.html">Solutions</a>
+          <a href="services.html" class="text-[#75a90f]">Services</a>
+          <a href="industries.html">Industries</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn-dark mt-2 w-max" href="contact.html">Get Started</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-content container-shell">
+        <h1 class="text-5xl font-black tracking-[-.055em] md:text-6xl">Services</h1>
+        <div class="mt-8 flex items-center justify-center gap-3 text-sm font-bold">
+          <a href="index.html" class="hover:text-mint">Home</a>
+          <i data-lucide="chevron-right" class="h-4 w-4"></i>
+          <span>Services</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Cards -->
+    <section class="bg-white py-20 md:py-24">
+      <div class="container-shell">
+        <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+          <!-- 01 -->
+          <article id="managed" class="service-card">
+            <h2 class="service-card__title"><span class="play"></span> Managed IT Services</h2>
+            <div class="px-7 pb-0 pt-7">
+              <p class="text-sm font-semibold text-[#8d9691]">Management</p>
+              <p class="mt-4 min-h-[74px] leading-7 text-[#59655f]">Monitoring, support, incident management, service reporting, and continuous improvement.</p>
+              <a class="read-more mt-5" href="#managed">Read More</a>
+            </div>
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80" alt="Managed IT Services">
+              <span class="icon-badge"><i data-lucide="monitor-cog" class="h-8 w-8"></i></span>
+            </div>
+          </article>
+
+          <!-- 02 -->
+          <article id="support-services" class="service-card">
+            <h2 class="service-card__title"><span class="play"></span> Support Services</h2>
+            <div class="px-7 pb-0 pt-7">
+              <p class="text-sm font-semibold text-[#8d9691]">Operations</p>
+              <p class="mt-4 min-h-[74px] leading-7 text-[#59655f]">Responsive support, incident handling, service desk coordination, and continuity for enterprise teams.</p>
+              <a class="read-more mt-5" href="support.html">Open Support</a>
+            </div>
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Backup and Recovery">
+              <span class="icon-badge"><i data-lucide="database-backup" class="h-8 w-8"></i></span>
+            </div>
+          </article>
+
+          <!-- 03 -->
+          <article id="cloud" class="service-card">
+            <h2 class="service-card__title"><span class="play"></span> Cloud Infrastructure</h2>
+            <div class="px-7 pb-0 pt-7">
+              <p class="text-sm font-semibold text-[#8d9691]">Infrastructure</p>
+              <p class="mt-4 min-h-[74px] leading-7 text-[#59655f]">Cloud foundations, migration planning, hosting environments, resilience, and optimization.</p>
+              <a class="read-more mt-5" href="#cloud">Read More</a>
+            </div>
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="Cloud Infrastructure">
+              <span class="icon-badge"><i data-lucide="cloud-cog" class="h-8 w-8"></i></span>
+            </div>
+          </article>
+
+          <!-- 04 -->
+          <article id="consulting" class="service-card">
+            <h2 class="service-card__title"><span class="play"></span> IT Professional Consulting</h2>
+            <div class="px-7 pb-0 pt-7">
+              <p class="text-sm font-semibold text-[#8d9691]">Consulting</p>
+              <p class="mt-4 min-h-[74px] leading-7 text-[#59655f]">Business and technology assessment, architecture, IBM solution planning, governance, and transformation roadmaps.</p>
+              <a class="read-more mt-5" href="#consulting">Read More</a>
+            </div>
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80" alt="IT Consulting">
+              <span class="icon-badge"><i data-lucide="presentation" class="h-8 w-8"></i></span>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article id="outsourcing" class="service-card">
+            <h2 class="service-card__title"><span class="play"></span> Outsourcing</h2>
+            <div class="px-7 pb-0 pt-7">
+              <p class="text-sm font-semibold text-[#8d9691]">Operations</p>
+              <p class="mt-4 min-h-[74px] leading-7 text-[#59655f]">Offshoring services, dedicated resources, managed teams, resource database access, and multi-industry staffing delivery.</p>
+              <a class="read-more mt-5" href="#outsourcing">Read More</a>
+            </div>
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=80" alt="Outsourcing">
+              <span class="icon-badge"><i data-lucide="users-round" class="h-8 w-8"></i></span>
+            </div>
+          </article>
+
+          <!-- 06 -->
+          <article id="red-hat" class="service-card">
+            <h2 class="service-card__title"><span class="play"></span> Infrastructure & Red Hat</h2>
+            <div class="px-7 pb-0 pt-7">
+              <p class="text-sm font-semibold text-[#8d9691]">Infrastructure</p>
+              <p class="mt-4 min-h-[74px] leading-7 text-[#59655f]">Enterprise infrastructure, Red Hat OpenShift enablement, platform readiness, and scalable operating foundations.</p>
+              <a class="read-more mt-5" href="#consulting">Read More</a>
+            </div>
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=900&q=80" alt="IT Design">
+              <span class="icon-badge"><i data-lucide="drafting-compass" class="h-8 w-8"></i></span>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-16 flex items-center justify-center gap-3">
+          <a class="pagination-btn active" href="#">1</a>
+          <a class="pagination-btn" href="#">2</a>
+          <a class="pagination-btn" href="#">-></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer pt-20">
+    <div class="container-shell relative z-10">
+      <div class="footer-grid grid gap-12 lg:grid-cols-[1.35fr_.8fr_.8fr_.8fr]">
+        <div class="relative min-h-[250px]">
+          <h3 class="text-3xl font-black tracking-[-.05em] text-white/18">Consulting</h3>
+          <div class="relative mt-8 max-w-[260px] rotate-[-9deg]">
+            <img class="rounded-xl shadow-2xl" src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=600&q=80" alt="IT support laptop">
+            <div class="absolute -right-8 -top-7 text-4xl"></div>
+            <div class="absolute left-5 top-5 max-w-[135px] rotate-[-3deg] text-lg font-black leading-tight text-deep">IT Support Tailored to Your Needs</div>
+          </div>
+          <a class="circle-demo absolute bottom-0 left-0 md:left-2" href="contact.html">
+            <span>-><br>Book a Free<br>Demo</span>
+          </a>
+        </div>
+
+        <div class="border-l border-white/10 pl-10">
+          <h4 class="mb-5 text-xl font-black text-white">Company</h4>
+          <a class="footer-link" href="about.html">About Us</a>
+          <a class="footer-link" href="about.html">Meet Our Team</a>
+          <a class="footer-link" href="solutions.html">How We Work</a>
+          <a class="footer-link" href="about.html">Mission & Vision</a>
+          <a class="footer-link" href="support.html">Support</a>
+        </div>
+
+        <div class="border-l border-white/10 pl-10">
+          <h4 class="mb-5 text-xl font-black text-white">Service</h4>
+          <a class="footer-link" href="services.html">Services</a>
+          <a class="footer-link" href="projects.html">Projects</a>
+          <a class="footer-link" href="support.html">Support Center</a>
+          <a class="footer-link" href="careers.html#academy">Tech-Hub Academy</a>
+          <a class="footer-link" href="contact.html">Contact</a>
+        </div>
+
+        <div class="border-l border-white/10 pl-10">
+          <h4 class="mb-5 text-xl font-black text-white">Help</h4>
+          <a class="footer-link" href="careers.html">Careers</a>
+          <a class="footer-link" href="insights.html">News & Updates</a>
+          <a class="footer-link" href="about.html">Partners</a>
+          <a class="footer-link" href="about.html">Testimonials</a>
+          <a class="footer-link" href="privacy-policy.html">Privacy Policy</a>
+        </div>
+      </div>
+
+      <div class="mt-14 grid items-end gap-8 border-b border-white/10 pb-12 lg:grid-cols-[1fr_1fr_1fr]">
+        <div></div>
+
+        <div>
+          <h2 class="text-5xl font-black tracking-[-.07em] text-white">Let's Chat!</h2>
+          <p class="mt-6 text-white">02 25165746</p>
+          <p class="mt-2 text-sm">Mon - Sat 9.00am to 6.00pm</p>
+          <div class="mt-7 flex items-center gap-3">
+            <span class="text-sm">Social Connect</span>
+            <a class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#">f</a>
+            <a class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#">in</a>
+            <a class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#">ig</a>
+            <a class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#">s</a>
+            <a class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#">yt</a>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between gap-6 lg:justify-end">
+          <a href="mailto:info@tech-hub.tech" class="underline decoration-white/30 underline-offset-4 hover:text-mint">info@tech-hub.tech</a>
+          <a class="grid h-14 w-14 place-items-center rounded-full bg-white text-deep" href="contact.html">
+            <i data-lucide="arrow-up-right" class="h-6 w-6"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-5 py-9 text-sm md:flex-row md:items-center md:justify-between">
+        <p>Copyright 2026 Tech Hub. All Rights Reserved.</p>
+        <div class="flex flex-wrap gap-5">
+          <a class="hover:text-mint" href="privacy-policy.html">Disclaimer</a>
+          <a class="hover:text-mint" href="privacy-policy.html">Privacy Policy</a>
+          <a class="hover:text-mint" href="privacy-policy.html">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+
+    <button onclick="window.scrollTo({top:0,behavior:'smooth'})" class="back-top absolute bottom-9 right-9" type="button" aria-label="Back to top">
+      <i data-lucide="chevron-up" class="h-5 w-5"></i>
+    </button>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script>
+    const menuButton = document.getElementById("menuButton");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    menuButton?.addEventListener("click", () => {
+      mobileMenu.classList.toggle("open");
+    });
+
+    if (window.lucide) {
+      lucide.createIcons();
+    }
+  </script>
+  <script src="js/main.js"></script>
+</body>
+</html>
+

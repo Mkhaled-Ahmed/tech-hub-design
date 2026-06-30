@@ -1,0 +1,1464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Tech Hub | IBM Platinum Partner & MEA Technology Provider</title>
+  <meta name="description"
+    content="Learn about Tech Hub, an IBM Platinum Partner in Egypt and MEA technology services provider for AI, integration, cloud, automation, managed IT, and outsourcing." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <style>
+    :root {
+      --dark: #002f24;
+      --dark-2: #013b2d;
+      --green: #c8f05b;
+      --green-2: #a9d93d;
+      --ink: #18332b;
+      --muted: #6f7d77;
+      --cream: #f7f4ec;
+      --line: #e9eee7;
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #fff;
+      color: var(--ink);
+      overflow-x: hidden
+    }
+
+    a {
+      text-decoration: none
+    }
+
+    .container-shell {
+      width: min(1160px, calc(100% - 40px));
+      margin-inline: auto
+    }
+
+    .topbar {
+      background: rgba(0, 47, 36, .76);
+      color: #fff;
+      font-size: 12px;
+      line-height: 1
+    }
+
+    .topbar .container-shell {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 42px
+    }
+
+    .topbar-left,
+    .topbar-right {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      flex-wrap: wrap
+    }
+
+    .topbar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: rgba(255, 255, 255, .84);
+      white-space: nowrap
+    }
+
+    .dot-icon {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--green);
+      display: inline-block;
+      box-shadow: 0 0 0 4px rgba(200, 240, 91, .16)
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, .96);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(0, 47, 36, .08)
+    }
+
+    .nav {
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 23px;
+      color: #4f8640;
+      letter-spacing: -.03em
+    }
+
+    .brand-mark {
+      width: 24px;
+      height: 24px;
+      border: 4px solid #75a842;
+      border-radius: 4px;
+      position: relative
+    }
+
+    .brand-mark:after {
+      content: "";
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      background: #fff;
+      border: 3px solid #75a842;
+      right: -8px;
+      bottom: -8px;
+      border-radius: 3px
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: 13px;
+      font-weight: 700;
+      color: #112b23
+    }
+
+    .nav-links a {
+      color: #112b23;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: .2s ease
+    }
+
+    .nav-links a:hover {
+      color: #5b8e24
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px
+    }
+
+    .lang {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 8px 13px;
+      font-size: 12px;
+      font-weight: 800;
+      background: #fff;
+      color: #122b23
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 999px;
+      padding: 13px 24px;
+      font-size: 13px;
+      font-weight: 800;
+      line-height: 1;
+      transition: .22s ease;
+      border: 0;
+      cursor: pointer;
+      white-space: nowrap
+    }
+
+    .btn-dark {
+      background: var(--dark);
+      color: #fff;
+      box-shadow: 0 14px 30px rgba(0, 47, 36, .18)
+    }
+
+    .btn-dark:hover {
+      transform: translateY(-2px);
+      background: #021f18
+    }
+
+    .btn-green {
+      background: var(--green);
+      color: var(--dark)
+    }
+
+    .btn-green:hover {
+      transform: translateY(-2px);
+      background: #b9ea3d
+    }
+
+    .icon-button {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #eef5e9;
+      color: var(--dark);
+      font-weight: 900
+    }
+
+    .hero {
+      position: relative;
+      padding: 78px 0 76px;
+      background: #fff;
+      text-align: center;
+      overflow: hidden
+    }
+
+    .hero:before {
+      content: "";
+      position: absolute;
+      left: 78px;
+      bottom: 230px;
+      width: 150px;
+      height: 150px;
+      background-image: radial-gradient(#b2dc45 1.4px, transparent 1.4px);
+      background-size: 12px 12px;
+      opacity: .62;
+      z-index: 0
+    }
+
+    .hero .container-shell {
+      position: relative;
+      z-index: 1
+    }
+
+    .hero h1 {
+      max-width: 920px;
+      margin: 0 auto;
+      font-size: clamp(42px, 5.3vw, 74px);
+      line-height: .98;
+      letter-spacing: -.058em;
+      font-weight: 900;
+      color: #243a34
+    }
+
+    .hero p {
+      max-width: 760px;
+      margin: 24px auto 0;
+      color: #6b7773;
+      font-size: 15px;
+      line-height: 1.9
+    }
+
+    .hero .btn {
+      margin-top: 28px
+    }
+
+    .hero-image {
+      margin: 58px auto 0;
+      width: 100%;
+      height: 500px;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 22px 65px rgba(0, 47, 36, .12)
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block
+    }
+
+    .lime-section {
+      padding: 82px 0;
+      background: #fff
+    }
+
+    .lime-panel {
+      position: relative;
+      background: var(--green);
+      border-radius: 8px;
+      padding: 70px 44px 50px;
+      overflow: hidden
+    }
+
+    .lime-panel:before {
+      content: "";
+      position: absolute;
+      right: -130px;
+      top: -130px;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 47, 36, .14)
+    }
+
+    .lime-panel-grid {
+      display: grid;
+      grid-template-columns: .9fr 1.1fr;
+      gap: 78px;
+      align-items: start;
+      max-width: 830px;
+      margin-inline: auto
+    }
+
+    .small-copy {
+      font-size: 13px;
+      line-height: 1.75;
+      color: #12352a;
+      font-weight: 650
+    }
+
+    .about-title {
+      font-size: 16px;
+      line-height: 1.6;
+      font-weight: 800;
+      color: #0c2e24;
+      max-width: 420px;
+      margin-bottom: 26px
+    }
+
+    .about-copy {
+      font-size: 14px;
+      line-height: 1.95;
+      color: #12372c;
+      max-width: 720px
+    }
+
+    .bullet-list {
+      margin-top: 38px;
+      display: grid;
+      gap: 18px;
+      font-size: 14px;
+      color: #12372c;
+      line-height: 1.55
+    }
+
+    .bullet-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start
+    }
+
+    .bullet-list li:before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      background: #0a3a2d;
+      border-radius: 50%;
+      margin-top: 9px;
+      flex: 0 0 auto
+    }
+
+    .stats-bar {
+      background: #002f24;
+      color: #fff;
+      border-radius: 10px;
+      margin: 58px 0 0;
+      padding: 40px 42px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 38px;
+      letter-spacing: -.045em;
+      line-height: 1;
+      font-weight: 900;
+      color: #fff
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 9px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, .7)
+    }
+
+    .section {
+      padding: 84px 0
+    }
+
+    .section-cream {
+      background: var(--cream)
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid #dfe8d7;
+      border-radius: 999px;
+      padding: 5px 12px;
+      background: #fff;
+      color: #4f7c20;
+      font-size: 11px;
+      font-weight: 900;
+      text-transform: capitalize;
+      letter-spacing: -.01em
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 28px;
+      margin-bottom: 38px
+    }
+
+    .section-title {
+      font-size: clamp(34px, 4vw, 58px);
+      letter-spacing: -.06em;
+      line-height: 1.05;
+      font-weight: 900;
+      color: #263a34
+    }
+
+    .section-copy {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #6e7975;
+      max-width: 560px
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+      max-width: 980px;
+      margin-inline: auto
+    }
+
+    .service-card {
+      background: #fff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #edf1e9;
+      box-shadow: 0 16px 44px rgba(0, 47, 36, .06);
+      transition: .22s ease
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 22px 60px rgba(0, 47, 36, .12)
+    }
+
+    .service-img {
+      height: 170px;
+      position: relative;
+      overflow: hidden;
+      background: #d9e2d8
+    }
+
+    .service-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: .3s ease;
+      filter: saturate(.95)
+    }
+
+    .service-card:hover .service-img img {
+      transform: scale(1.05)
+    }
+
+    .service-badge {
+      position: absolute;
+      right: 16px;
+      top: 16px;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--green);
+      color: #082d22;
+      font-weight: 900;
+      border: 4px solid rgba(255, 255, 255, .5)
+    }
+
+    .service-body {
+      padding: 22px 24px 26px
+    }
+
+    .service-title {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      color: #172d25;
+      font-size: 17px;
+      font-weight: 850;
+      letter-spacing: -.02em
+    }
+
+    .play-dot {
+      width: 0;
+      height: 0;
+      border-top: 6px solid transparent;
+      border-bottom: 6px solid transparent;
+      border-left: 9px solid #5a8f13;
+      display: inline-block
+    }
+
+    .service-body small {
+      display: block;
+      margin-top: 28px;
+      color: #8b938f;
+      font-weight: 700
+    }
+
+    .service-body p {
+      margin-top: 10px;
+      color: #6a7570;
+      font-size: 13px;
+      line-height: 1.8
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 18px;
+      color: #355e12;
+      font-size: 13px;
+      font-weight: 900
+    }
+
+    .slider-arrows {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 44px
+    }
+
+    .slider-arrows button {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid #e2eadc;
+      background: #fff;
+      color: #264238;
+      font-weight: 800
+    }
+
+    .faq-wrap {
+      max-width: 980px;
+      margin-inline: auto;
+      padding-top: 10px
+    }
+
+    .faq-label {
+      text-align: center;
+      margin-bottom: 58px
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 44px
+    }
+
+    .faq-col {
+      display: grid;
+      gap: 14px;
+      align-content: start
+    }
+
+    .faq-item {
+      background: #fff;
+      border-radius: 7px;
+      box-shadow: 0 14px 34px rgba(0, 47, 36, .05);
+      overflow: hidden;
+      border: 1px solid #edf1e9
+    }
+
+    .faq-q {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 18px 20px;
+      font-size: 14px;
+      font-weight: 850;
+      color: #203830
+    }
+
+    .faq-no {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #445a52;
+      font-size: 11px;
+      font-weight: 900
+    }
+
+    .faq-icon {
+      width: 23px;
+      height: 23px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #f2f7ee;
+      color: #0a3328;
+      font-weight: 900
+    }
+
+    .faq-item.active .faq-q {
+      background: #002f24;
+      color: #fff
+    }
+
+    .faq-item.active .faq-icon {
+      background: #fff;
+      color: #002f24
+    }
+
+    .faq-a {
+      padding: 18px 20px 22px;
+      font-size: 13px;
+      line-height: 1.85;
+      color: #6b7571;
+      background: #fff
+    }
+
+    .platform-grid {
+      display: grid;
+      grid-template-columns: .82fr 1.18fr;
+      gap: 54px;
+      align-items: center
+    }
+
+    .platform-title {
+      font-size: clamp(36px, 4vw, 60px);
+      line-height: 1.02;
+      letter-spacing: -.06em;
+      font-weight: 900;
+      color: #233a33
+    }
+
+    .platform-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px
+    }
+
+    .platform-card {
+      display: grid;
+      grid-template-columns: 54px 1fr;
+      gap: 16px;
+      align-items: center;
+      padding: 24px;
+      border-radius: 10px;
+      background: #fff;
+      border: 1px solid #edf1e9;
+      box-shadow: 0 16px 45px rgba(0, 47, 36, .07)
+    }
+
+    .platform-icon {
+      width: 47px;
+      height: 47px;
+      border-radius: 12px;
+      background: #eaf7ff;
+      display: grid;
+      place-items: center;
+      color: #1080c4
+    }
+
+    .platform-card h3 {
+      font-size: 16px;
+      font-weight: 900;
+      color: #223a33
+    }
+
+    .platform-card p {
+      margin-top: 7px;
+      font-size: 12px;
+      line-height: 1.6;
+      color: #77827e
+    }
+
+    .logos {
+      margin-top: 76px;
+      text-align: center
+    }
+
+    .logos-title {
+      font-size: 13px;
+      color: #77837e;
+      font-weight: 900;
+      letter-spacing: -.01em;
+      margin-bottom: 36px
+    }
+
+    .logos-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+      opacity: .34;
+      filter: grayscale(1)
+    }
+
+    .logos-row span {
+      font-size: 25px;
+      font-weight: 900;
+      color: #60736c;
+      letter-spacing: -.04em;
+      white-space: nowrap
+    }
+
+    .footer {
+      position: relative;
+      background: #002f24;
+      color: #fff;
+      padding: 88px 0 36px;
+      overflow: hidden
+    }
+
+    .footer:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 1px;
+      background: rgba(255, 255, 255, .12)
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: .95fr 1.25fr 1fr;
+      gap: 52px;
+      align-items: end
+    }
+
+    .footer-art {
+      position: relative;
+      min-height: 280px
+    }
+
+    .laptop-card {
+      position: absolute;
+      left: 28px;
+      top: 30px;
+      width: 190px;
+      height: 150px;
+      border-radius: 8px;
+      background: linear-gradient(140deg, #cbf25c, #8ac52b);
+      transform: rotate(-14deg);
+      box-shadow: 0 30px 60px rgba(0, 0, 0, .18);
+      padding: 22px;
+      color: #0c352a;
+      font-size: 20px;
+      line-height: 1.05;
+      font-weight: 900
+    }
+
+    .leaf {
+      position: absolute;
+      left: 190px;
+      top: 36px;
+      width: 90px;
+      height: 70px;
+      background: linear-gradient(120deg, #28a75a, #b6e760);
+      clip-path: polygon(0 50%, 35% 15%, 65% 35%, 100% 0, 74% 54%, 100% 100%, 55% 74%, 20% 100%);
+      transform: rotate(24deg);
+      opacity: .9
+    }
+
+    .book-btn {
+      position: absolute;
+      left: 4px;
+      bottom: 6px;
+      width: 124px;
+      height: 124px;
+      border-radius: 50%;
+      background: #fff;
+      color: #0a3228;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-weight: 900;
+      font-size: 15px;
+      box-shadow: 0 22px 60px rgba(0, 0, 0, .18)
+    }
+
+    .footer-title {
+      font-size: clamp(46px, 7vw, 84px);
+      letter-spacing: -.08em;
+      line-height: .9;
+      font-weight: 900;
+      color: #d9e6e1;
+      margin-bottom: 22px
+    }
+
+    .footer-contact {
+      color: rgba(255, 255, 255, .74);
+      font-size: 13px;
+      line-height: 1.9
+    }
+
+    .footer-social {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 20px
+    }
+
+    .footer-social a {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: rgba(255, 255, 255, .09);
+      color: rgba(255, 255, 255, .8);
+      font-size: 12px;
+      font-weight: 900
+    }
+
+    .footer-links {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+      align-self: start
+    }
+
+    .footer-links h3 {
+      font-size: 14px;
+      font-weight: 900;
+      margin-bottom: 18px;
+      color: #fff
+    }
+
+    .footer-links ul {
+      display: grid;
+      gap: 13px;
+      font-size: 12px;
+      color: rgba(255, 255, 255, .66)
+    }
+
+    .footer-links a {
+      color: rgba(255, 255, 255, .66)
+    }
+
+    .footer-email {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin-top: 34px;
+      color: rgba(255, 255, 255, .8);
+      font-size: 13px
+    }
+
+    .send-btn {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: #fff;
+      color: #002f24;
+      display: grid;
+      place-items: center;
+      font-weight: 900;
+      font-size: 24px;
+      transform: rotate(-35deg)
+    }
+
+    .footer-bottom {
+      margin-top: 72px;
+      padding-top: 26px;
+      border-top: 1px solid rgba(255, 255, 255, .08);
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      color: rgba(255, 255, 255, .56);
+      font-size: 12px;
+      flex-wrap: wrap
+    }
+
+    .footer-bottom a {
+      color: rgba(255, 255, 255, .56);
+      margin-left: 18px
+    }
+
+    .scroll-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: #073d2f;
+      color: var(--green);
+      border: 1px solid rgba(200, 240, 91, .55);
+      z-index: 60;
+      font-weight: 900
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity .7s ease, transform .7s ease
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: none
+    }
+
+    @media(max-width:980px) {
+      .topbar .container-shell {
+        justify-content: center
+      }
+
+      .topbar-right {
+        display: none
+      }
+
+      .nav {
+        height: auto;
+        padding: 16px 0;
+        align-items: flex-start
+      }
+
+      .nav-links {
+        display: none
+      }
+
+      .nav-actions {
+        margin-left: auto
+      }
+
+      .hero {
+        padding-top: 54px
+      }
+
+      .hero-image {
+        height: 380px
+      }
+
+      .lime-panel-grid,
+      .platform-grid,
+      .footer-grid {
+        grid-template-columns: 1fr
+      }
+
+      .stats-bar {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .faq-grid {
+        grid-template-columns: 1fr
+      }
+
+      .footer-links {
+        grid-template-columns: repeat(3, 1fr)
+      }
+
+      .footer-grid {
+        align-items: start
+      }
+
+      .footer-art {
+        min-height: 220px
+      }
+
+      .section-head {
+        display: block
+      }
+
+      .section-copy {
+        margin-top: 16px
+      }
+
+      .logos-row {
+        flex-wrap: wrap;
+        justify-content: center
+      }
+    }
+
+    @media(max-width:680px) {
+      .container-shell {
+        width: min(100% - 28px, 1160px)
+      }
+
+      .topbar {
+        display: none
+      }
+
+      .brand {
+        font-size: 20px
+      }
+
+      .lang,
+      .icon-button {
+        display: none
+      }
+
+      .btn {
+        padding: 12px 18px
+      }
+
+      .hero h1 {
+        font-size: 43px
+      }
+
+      .hero-image {
+        height: 270px;
+        margin-top: 38px
+      }
+
+      .lime-section,
+      .section {
+        padding: 56px 0
+      }
+
+      .lime-panel {
+        padding: 46px 20px
+      }
+
+      .stats-bar {
+        grid-template-columns: 1fr;
+        padding: 28px
+      }
+
+      .services-grid,
+      .platform-cards {
+        grid-template-columns: 1fr
+      }
+
+      .footer-links {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .footer-title {
+        font-size: 54px
+      }
+
+      .footer-bottom {
+        display: block
+      }
+
+      .footer-bottom div:last-child {
+        margin-top: 14px
+      }
+
+      .platform-card {
+        grid-template-columns: 46px 1fr;
+        padding: 18px
+      }
+
+      .hero:before {
+        display: none
+      }
+    }
+  
+
+    /* responsive-nav-guard */
+    @media (max-width: 1535px) {
+      .desktop-actions { display: none !important; }
+    }
+
+    @media (max-width: 1279px) {
+      .desktop-nav,
+      .desktop-actions,
+      .nav-links,
+      .nav-actions { display: none !important; }
+
+      #menuButton,
+      #menuBtn { display: grid !important; }
+    }
+
+    @media (min-width: 1280px) {
+      #menuButton,
+      #menuBtn { display: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="container-shell">
+      <div class="topbar-left">
+        <span class="topbar-item"><span class="dot-icon"></span>3 Road 262 New Maadi, Gazeyer Sqr, Cairo-Egypt</span>
+        <span class="topbar-item"><span class="dot-icon"></span>02 25165746</span>
+        <span class="topbar-item"><span class="dot-icon"></span>info@tech-hub.tech</span>
+        <span class="topbar-item"><span class="dot-icon"></span>Live Chat</span>
+      </div>
+      <div class="topbar-right">
+        <strong>IBM Platinum Partner in Egypt.</strong>
+        <span>Learn More.</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container-shell nav">
+      <a href="index.html" class="brand" aria-label="Tech Hub home"><span class="brand-mark"></span><span>Tech
+          Hub</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home <span>></span></a>
+        <a href="about.html">About <span>></span></a>
+        <a href="projects.html">Projects <span>></span></a>
+        <a href="services.html">Services <span>></span></a>
+        <a href="technologies-ai.html">Technologies <span>></span></a>
+        <a href="careers.html">Jobs <span>></span></a>
+        <a href="support.html">Support</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <span class="lang">EN EN</span>
+        <a class="btn btn-dark" href="contact.html">Get Started</a>
+        <span class="icon-button">menu</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container-shell">
+        <div class="reveal">
+          <h1>IBM Platinum Partner delivering enterprise technology across MEA</h1>
+          <p>TECH-HUB is a professional IT technical services provider based in Egypt and the UAE, combining consulting,
+            implementation, managed services, support, training, and outsourcing for enterprise transformation.</p>
+          <a href="contact.html" class="btn btn-dark">Contact Us</a>
+        </div>
+        <div class="hero-image reveal">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1800&q=80"
+            alt="Business team collaboration meeting" />
+        </div>
+      </div>
+    </section>
+
+    <section class="lime-section" id="who-we-are">
+      <div class="container-shell">
+        <div class="lime-panel reveal">
+          <div class="lime-panel-grid">
+            <div></div>
+            <div>
+              <p class="small-copy">We keep clients involved through transparent workflows, flexible engagement models,
+                dedicated expert teams, and direct step-by-step collaboration.</p>
+              <a class="btn btn-dark" href="contact.html" style="margin-top:26px">Contact Us</a>
+            </div>
+          </div>
+
+          <div style="max-width:840px;margin:28px auto 0">
+            <h2 class="about-title">Empowering enterprises with IBM, Red Hat, cloud, AI, and integration expertise</h2>
+            <p class="about-copy">TECH-HUB helps organizations modernize business operations through cloud computing,
+              integration, data and AI, cybersecurity, infrastructure management, business automation, and managed IT
+              services.</p>
+            <p class="about-copy" style="margin-top:18px">As an IBM Platinum Partner and Red Hat Advanced Business
+              Partner, we deliver consulting, implementation, managed services, training, and support that improve
+              efficiency, accelerate innovation, and create measurable digital transformation outcomes.</p>
+
+            <span id="why-us" class="block scroll-mt-28"></span>
+            <ul class="bullet-list" role="list">
+              <li>Ability to deliver sold technical solutions with professionalism and practical execution.</li>
+              <li>Flexible, client-centric delivery model with transparent workflow and dedicated expert teams.</li>
+              <li>Strong market reputation supported by IBM Platinum and Red Hat Advanced partnerships.</li>
+            </ul>
+
+            <span id="mission-vision-values" class="block scroll-mt-28"></span>
+            <p class="about-copy" style="margin-top:36px;font-weight:750;color:#14372c">Mission: deliver efficient,
+              effective IT technical services that help enterprises improve productivity, integration, and innovation.</p>
+            <p class="about-copy" style="margin-top:38px">Values: quality, professionalism, teamwork, loyalty,
+              nurturing talent, innovation, and long-term client engagement.</p>
+          </div>
+
+          <span id="success-stories" class="block scroll-mt-28"></span>
+          <div class="stats-bar reveal">
+            <div class="stat"><strong data-count="2015" data-suffix="">0</strong><span>Established</span></div>
+            <div class="stat"><strong data-count="4.9" data-suffix="">0</strong><span>Customer Rating</span></div>
+            <div class="stat"><strong data-count="100" data-suffix="+">0+</strong><span>Projects Completed</span></div>
+            <div class="stat"><strong data-count="500" data-suffix="+">0+</strong><span>Resources Deployed</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container-shell">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Services Offer</span>
+            <h2 class="section-title" style="margin-top:22px">Our Services</h2>
+          </div>
+          <p class="section-copy">A focused view of the capabilities Tech Hub uses to support enterprise transformation
+            programs and long-term operations.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-img">
+              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"
+                alt="Backup and recovery work" />
+              <span class="service-badge">IT</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title"><span class="play-dot"></span>IBM WebMethods Integration</h3>
+              <small>Technology</small>
+              <p>Connect enterprise systems, APIs, workflows, and data flows through IBM-aligned integration expertise.</p>
+              <a href="services.html" class="text-link">View More -></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-img">
+              <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=80"
+                alt="IT design and consulting team" />
+              <span class="service-badge">[]</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title"><span class="play-dot"></span>Cloud, Data & AI</h3>
+              <small>Technology</small>
+              <p>Design scalable cloud foundations, analytics capabilities, AI use cases, and modernization roadmaps.</p>
+              <a href="services.html" class="text-link">View More -></a>
+            </div>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-img">
+              <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?auto=format&fit=crop&w=900&q=80"
+                alt="Data security dashboard" />
+              <span class="service-badge">ig</span>
+            </div>
+            <div class="service-body">
+              <h3 class="service-title"><span class="play-dot"></span>Managed IT & Outsourcing</h3>
+              <small>Technology</small>
+              <p>Provide managed support, resource deployment, operational reporting, and service continuity.</p>
+              <a href="services.html" class="text-link">View More -></a>
+            </div>
+          </article>
+        </div>
+        <div class="slider-arrows"><button aria-label="Previous"><-</button><button aria-label="Next">-></button></div>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="faq">
+      <div class="container-shell faq-wrap">
+        <div class="faq-label reveal"><span class="eyebrow">FAQs</span></div>
+        <div class="faq-grid">
+          <div class="faq-col reveal">
+            <article class="faq-item active">
+              <div class="faq-q"><span>What does Tech Hub deliver?</span><span class="faq-no">01 <span class="faq-icon">-</span></span>
+              </div>
+              <div class="faq-a">Tech Hub delivers consulting, implementation, managed services, support, training, and outsourcing across cloud, integration, data, AI, automation, cybersecurity, and infrastructure management.</div>
+            </article>
+            <article class="faq-item">
+              <div class="faq-q"><span>Where does Tech Hub operate?</span><span class="faq-no">02 <span
+                    class="faq-icon">+</span></span></div>
+            </article>
+            <article class="faq-item">
+              <div class="faq-q"><span>Which partnerships support delivery?</span><span class="faq-no">03 <span class="faq-icon">+</span></span>
+              </div>
+            </article>
+            <article class="faq-item">
+              <div class="faq-q"><span>How do clients stay involved?</span><span class="faq-no">04 <span class="faq-icon">+</span></span>
+              </div>
+            </article>
+          </div>
+          <div class="faq-col reveal">
+            <article class="faq-item">
+              <div class="faq-q"><span>Which industries are priority sectors?</span><span class="faq-no">05 <span class="faq-icon">+</span></span>
+              </div>
+            </article>
+            <article class="faq-item">
+              <div class="faq-q"><span>Does Tech Hub provide outsourcing?</span><span class="faq-no">06 <span class="faq-icon">+</span></span>
+              </div>
+            </article>
+            <article class="faq-item">
+              <div class="faq-q"><span>Can Tech Hub support IBM solutions?</span><span class="faq-no">07 <span class="faq-icon">+</span></span>
+              </div>
+            </article>
+            <article class="faq-item">
+              <div class="faq-q"><span>How do we start a project?</span><span class="faq-no">08 <span class="faq-icon">+</span></span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="partners">
+      <div class="container-shell">
+        <div class="platform-grid">
+          <div class="reveal">
+            <span class="eyebrow">Strategic Positioning</span>
+            <h2 class="platform-title" style="margin-top:22px">Partnerships and operating principles</h2>
+            <p class="section-copy" style="margin-top:20px">Tech Hub's credibility is built through certified
+              partnerships, proven enterprise implementation work, and transparent client engagement.</p>
+            <a href="contact.html" class="btn btn-green" style="margin-top:28px">Learn More</a>
+          </div>
+          <div class="platform-cards">
+            <article class="platform-card reveal">
+              <div class="platform-icon">f</div>
+              <div>
+                <h3>IBM Platinum Partner</h3>
+                <p>Enterprise-grade IBM solutions across cloud, AI, integration, and analytics.</p>
+              </div>
+            </article>
+            <article class="platform-card reveal">
+              <div class="platform-icon">in</div>
+              <div>
+                <h3>Red Hat Advanced Partner</h3>
+                <p>Reliable, scalable infrastructure and OpenShift-related enablement.</p>
+              </div>
+            </article>
+            <article class="platform-card reveal">
+              <div class="platform-icon">S</div>
+              <div>
+                <h3>Client Engagement</h3>
+                <p>Direct collaboration, transparent workflow, and tailored delivery models.</p>
+              </div>
+            </article>
+            <article class="platform-card reveal">
+              <div class="platform-icon">in</div>
+              <div>
+                <h3>Expert Team Model</h3>
+                <p>Dedicated technical teams assigned according to long-term client needs.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div id="clients" class="logos reveal">
+          <div class="logos-title">Trusted Partners</div>
+          <div class="logos-row">
+            <span>IBM</span><span>Red Hat</span><span>United Foods</span><span>NBE</span><span>Central Bank</span><span>UAE Ministry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container-shell">
+      <div class="footer-grid">
+        <div class="footer-art reveal">
+          <div class="laptop-card">IT Support<br />Tailored To Your Needs</div>
+          <div class="leaf"></div>
+          <a href="contact.html" class="book-btn">Book A Free<br />Demo</a>
+        </div>
+
+        <div class="reveal">
+          <h2 class="footer-title">Let's Chat!</h2>
+          <p class="footer-contact">02 25165746  -  01015000461<br />info@tech-hub.tech</p>
+          <div class="footer-social">
+            <span style="font-size:12px;color:rgba(255,255,255,.68);margin-right:6px">Social Connect</span>
+            <a href="#">f</a><a href="#">in</a><a href="#">in</a><a href="#">yt</a><a href="#">ig</a>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="footer-links">
+            <div>
+              <h3>Company</h3>
+              <ul role="list">
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="about.html#who-we-are">Meet Our Team</a></li>
+                <li><a href="about.html#services">How We Work</a></li>
+                <li><a href="about.html#partners">Mission & Vision</a></li>
+                <li><a href="contact.html">Help</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Service</h3>
+              <ul role="list">
+                <li><a href="services.html">Services</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="support.html">Support Center</a></li>
+                <li><a href="careers.html#academy">Tech-Hub Academy</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <h3>Help</h3>
+              <ul role="list">
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="insights.html">News & Updates</a></li>
+                <li><a href="about.html#partners">Partners</a></li>
+                <li><a href="about.html">Testimonials</a></li>
+                <li><a href="privacy-policy.html">Privacy Policy</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-email"><a style="color:rgba(255,255,255,.82);text-decoration:underline"
+              href="mailto:info@tech-hub.tech">info@tech-hub.tech</a><span class="send-btn">-></span></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>Copyrights Copyright 2026 Tech Hub. All Rights Reserved.</div>
+        <div><a href="support.html">Support</a><a href="privacy-policy.html">Privacy Policy</a><a href="contact.html">Contact</a></div>
+      </div>
+    </div>
+  </footer>
+  <a href="#" class="scroll-top" aria-label="Back to top">^</a>
+
+  <script>
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); revealObserver.unobserve(entry.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+    const counters = document.querySelectorAll('[data-count]');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = Number(el.dataset.count || 0);
+        const suffix = el.dataset.suffix || '';
+        const isFloat = String(target).includes('.') || target % 1 !== 0;
+        let current = 0;
+        const steps = 52;
+        const increment = target / steps;
+        const timer = setInterval(() => {
+          current += increment;
+          if (current >= target) { current = target; clearInterval(timer); }
+          el.textContent = (isFloat ? current.toFixed(1) : Math.round(current)) + suffix;
+        }, 22);
+        counterObserver.unobserve(el);
+      });
+    }, { threshold: .5 });
+    counters.forEach(counter => counterObserver.observe(counter));
+
+    document.querySelectorAll('.faq-item').forEach(item => {
+      item.addEventListener('click', () => {
+        document.querySelectorAll('.faq-item').forEach(i => {
+          if (i !== item) i.classList.remove('active');
+          const icon = i.querySelector('.faq-icon');
+          if (icon) icon.textContent = i === item && !item.classList.contains('active') ? '-' : '+';
+        });
+        item.classList.toggle('active');
+        const icon = item.querySelector('.faq-icon');
+        if (icon) icon.textContent = item.classList.contains('active') ? '-' : '+';
+      });
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
+

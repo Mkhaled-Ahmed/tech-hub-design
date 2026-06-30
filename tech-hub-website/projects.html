@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects & Success Stories | Tech Hub</title>
+  <meta name="description"
+    content="Explore Tech Hub projects, success stories, IBM Aspera financial sector work, business automation dashboards, and enterprise delivery credentials." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .project-hero {
+      min-height: 580px;
+      background:
+        linear-gradient(90deg, rgba(0, 43, 34, .9), rgba(0, 43, 34, .58)),
+        url("https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1800&q=85") center / cover no-repeat;
+      color: #fff;
+    }
+
+    .project-card img {
+      height: 260px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .signal-tile {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+      padding: 24px;
+    }
+
+    .client-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+    }
+  
+
+    /* responsive-nav-guard */
+    @media (max-width: 1535px) {
+      .desktop-actions { display: none !important; }
+    }
+
+    @media (max-width: 1279px) {
+      .desktop-nav,
+      .desktop-actions,
+      .nav-links,
+      .nav-actions { display: none !important; }
+
+      #menuButton,
+      #menuBtn { display: grid !important; }
+    }
+
+    @media (min-width: 1280px) {
+      #menuButton,
+      #menuBtn { display: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+  <div data-component="site-header"></div>
+
+  <main>
+    <section class="project-hero">
+      <div class="container-shell flex min-h-[580px] items-end py-16">
+        <div class="max-w-4xl">
+          <span class="section-label light">Projects</span>
+          <h1 class="mt-5 text-5xl font-black leading-tight tracking-normal md:text-7xl">Enterprise work that proves delivery capacity</h1>
+          <p class="mt-6 max-w-3xl text-lg leading-8 text-white/78">A focused showcase for Tech Hub success stories, customer outcomes, and strategic partner milestones across IBM, Red Hat, automation, secure data movement, and enterprise operations.</p>
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a class="btn-light" href="#success-stories">View Stories</a>
+            <a class="btn-secondary" href="contact.html">Start a Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-white">
+      <div class="container-shell">
+        <div class="grid gap-8 lg:grid-cols-[.45fr_.55fr] lg:items-end">
+          <div>
+            <span class="section-label">Project Focus</span>
+            <h2 class="mt-5 text-4xl font-black leading-tight tracking-normal md:text-5xl">Projects grouped by real business outcome</h2>
+          </div>
+          <p class="text-lg leading-8 text-[#5f6d67]">The site now highlights the themes requested in the sitemap and meeting notes: client credibility, success stories, banking strength, outsourcing capacity, and strategic IBM/Red Hat positioning.</p>
+        </div>
+
+        <div class="mt-12 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <article class="signal-tile">
+            <i data-lucide="landmark" class="h-8 w-8 text-[#75a90f]"></i>
+            <h3 class="mt-5 text-xl font-black">Financial Sector</h3>
+            <p class="mt-3 text-sm leading-6 text-[#6b7772]">Secure transfer, governed operations, and banking-grade delivery discipline.</p>
+          </article>
+          <article class="signal-tile">
+            <i data-lucide="workflow" class="h-8 w-8 text-[#75a90f]"></i>
+            <h3 class="mt-5 text-xl font-black">Automation</h3>
+            <p class="mt-3 text-sm leading-6 text-[#6b7772]">Business process automation, dashboards, and operational visibility.</p>
+          </article>
+          <article class="signal-tile">
+            <i data-lucide="plug-zap" class="h-8 w-8 text-[#75a90f]"></i>
+            <h3 class="mt-5 text-xl font-black">Integration</h3>
+            <p class="mt-3 text-sm leading-6 text-[#6b7772]">IBM WebMethods, APIs, data movement, and enterprise platform connectivity.</p>
+          </article>
+          <article class="signal-tile">
+            <i data-lucide="users-round" class="h-8 w-8 text-[#75a90f]"></i>
+            <h3 class="mt-5 text-xl font-black">Outsourcing</h3>
+            <p class="mt-3 text-sm leading-6 text-[#6b7772]">Dedicated teams, staffing support, managed delivery, and resource deployment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="success-stories" class="section-pad light-pattern">
+      <div class="container-shell relative z-10">
+        <div class="max-w-3xl">
+          <span class="section-label">Success Stories</span>
+          <h2 class="mt-5 text-4xl font-black leading-tight tracking-normal md:text-5xl">Client outcomes from the current Tech Hub story</h2>
+        </div>
+
+        <div class="mt-12 grid gap-7 lg:grid-cols-2">
+          <article class="project-card card p-5">
+            <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?auto=format&fit=crop&w=1200&q=85" alt="Banking data transfer operations" />
+            <div class="p-4">
+              <span class="section-label">Banking & Finance</span>
+              <h3 class="mt-4 text-3xl font-black tracking-normal">National Bank of Egypt IBM Aspera Journey</h3>
+              <p class="mt-4 leading-7 text-[#65716c]">A financial-sector success story around managing critical banking data across multiple sites, with speed, security, and reliability as the core requirements.</p>
+              <div class="mt-6 flex flex-wrap gap-2 text-xs font-black uppercase text-[#1e3a33]">
+                <span class="rounded-full bg-[#edf4df] px-3 py-2">IBM Aspera</span>
+                <span class="rounded-full bg-[#edf4df] px-3 py-2">Secure Transfer</span>
+                <span class="rounded-full bg-[#edf4df] px-3 py-2">Financial Services</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card p-5">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85" alt="Business automation dashboard" />
+            <div class="p-4">
+              <span class="section-label">Business Automation</span>
+              <h3 class="mt-4 text-3xl font-black tracking-normal">United Foods Automation Dashboard</h3>
+              <p class="mt-4 leading-7 text-[#65716c]">After a successful proof of concept, United Foods streamlined workflows with IBM Cloud Pak for Business Automation and worked with Tech Hub on a performance dashboard.</p>
+              <div class="mt-6 flex flex-wrap gap-2 text-xs font-black uppercase text-[#1e3a33]">
+                <span class="rounded-full bg-[#edf4df] px-3 py-2">IBM Cloud Pak</span>
+                <span class="rounded-full bg-[#edf4df] px-3 py-2">Workflow Automation</span>
+                <span class="rounded-full bg-[#edf4df] px-3 py-2">Dashboard</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-white">
+      <div class="container-shell">
+        <div class="grid gap-10 lg:grid-cols-[.45fr_.55fr] lg:items-center">
+          <div>
+            <span class="section-label">Partner Milestones</span>
+            <h2 class="mt-5 text-4xl font-black leading-tight tracking-normal md:text-5xl">Credibility signals that belong near the work</h2>
+            <p class="mt-6 leading-8 text-[#65716c]">Projects are supported by strategic vendor alignment, including IBM Platinum Partner status in Egypt and Red Hat Advanced Business Partner recognition.</p>
+            <a class="btn-dark mt-8" href="about.html#partners">View Partners</a>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <article class="signal-tile">
+              <i data-lucide="badge-check" class="h-9 w-9 text-[#75a90f]"></i>
+              <h3 class="mt-5 text-2xl font-black">IBM Platinum Partner</h3>
+              <p class="mt-3 leading-7 text-[#6b7772]">Recognized IBM Partner Plus Platinum positioning for enterprise IBM delivery in Egypt.</p>
+            </article>
+            <article class="signal-tile">
+              <i data-lucide="badge-check" class="h-9 w-9 text-[#75a90f]"></i>
+              <h3 class="mt-5 text-2xl font-black">Red Hat Advanced Partner</h3>
+              <p class="mt-3 leading-7 text-[#6b7772]">Advanced Business Partner status supporting platform, OpenShift, and modernization conversations.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad-sm dark-pattern">
+      <div class="container-shell relative z-10">
+        <p class="text-center text-xs font-black uppercase tracking-[.2em] text-white/55">Featured ecosystem and client names</p>
+        <div class="client-strip mt-9">
+          <div class="logo-placeholder">IBM</div>
+          <div class="logo-placeholder">Red Hat</div>
+          <div class="logo-placeholder">National Bank of Egypt</div>
+          <div class="logo-placeholder">United Foods</div>
+          <div class="logo-placeholder">Central Bank of Egypt</div>
+          <div class="logo-placeholder">UAE Ministry of Finance</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad bg-white">
+      <div class="container-shell grid gap-8 lg:grid-cols-[.65fr_.35fr] lg:items-center">
+        <div>
+          <span class="section-label">Next Project</span>
+          <h2 class="mt-5 text-4xl font-black leading-tight tracking-normal md:text-5xl">Turn the next capability into a publishable success story</h2>
+          <p class="mt-6 text-lg leading-8 text-[#65716c]">Use Tech Hub delivery teams for P2P automation, courier management, integration, support operations, analytics, AI, or outsourcing programs.</p>
+        </div>
+        <div class="flex flex-wrap gap-3 lg:justify-end">
+          <a class="btn-dark" href="solutions.html">Explore Solutions</a>
+          <a class="btn-light" href="contact.html">Contact Team</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-component="site-footer"></div>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

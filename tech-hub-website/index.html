@@ -1,0 +1,1704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech Hub | IBM Platinum Partner in Egypt</title>
+  <meta name="description"
+    content="Tech Hub is an IBM Platinum Partner in Egypt delivering AI, integration, cloud, automation, managed IT, and outsourcing services across Egypt, MEA, and GCC markets." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+  <style>
+    :root {
+      --green: #003d32;
+      --green-2: #062d27;
+      --lime: #c9f46a;
+      --cream: #f4f1e9;
+      --ink: #101817;
+      --muted: #6e7772;
+      --line: #e4e0d6;
+    }
+
+    * {
+      scroll-behavior: smooth
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #fff;
+      color: var(--ink)
+    }
+
+    .container-x {
+      width: min(1320px, calc(100% - 32px));
+      margin-inline: auto
+    }
+
+    .btn-main {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      padding: .92rem 1.35rem;
+      font-size: .82rem;
+      font-weight: 800;
+      letter-spacing: .01em;
+      transition: .25s ease;
+      box-shadow: 0 16px 34px rgba(0, 61, 50, .16)
+    }
+
+    .btn-main:hover {
+      transform: translateY(-2px);
+      background: #002e27
+    }
+
+    .btn-light {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      border-radius: 999px;
+      background: var(--lime);
+      color: #09251f;
+      padding: .92rem 1.35rem;
+      font-size: .82rem;
+      font-weight: 900;
+      transition: .25s ease
+    }
+
+    .btn-light:hover {
+      transform: translateY(-2px);
+      filter: saturate(1.1)
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .55rem;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--green);
+      padding: .86rem 1.25rem;
+      font-size: .8rem;
+      font-weight: 900;
+      transition: .25s ease
+    }
+
+    .btn-white:hover {
+      transform: translateY(-2px)
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: .45rem;
+      border-radius: 999px;
+      background: rgba(201, 244, 106, .22);
+      color: #d9ff83;
+      padding: .48rem .82rem;
+      font-size: .72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .08em
+    }
+
+    .section-title {
+      font-size: clamp(2rem, 4vw, 4.4rem);
+      line-height: .98;
+      letter-spacing: -.065em;
+      font-weight: 900;
+      color: var(--ink)
+    }
+
+    .mini-title {
+      font-size: .72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: var(--green)
+    }
+
+    .soft-card {
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 1.1rem;
+      box-shadow: 0 20px 60px rgba(8, 23, 19, .06)
+    }
+
+    .dark-card {
+      background: #073a31;
+      border: 1px solid rgba(255, 255, 255, .10);
+      border-radius: 1.05rem;
+      color: #fff
+    }
+
+    .hero-bg {
+      background-image: linear-gradient(90deg, rgba(0, 35, 29, .94) 0%, rgba(0, 48, 40, .82) 42%, rgba(0, 48, 40, .28) 100%), url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1800&q=85');
+      background-size: cover;
+      background-position: center
+    }
+
+    .circle-progress {
+      background: conic-gradient(var(--lime) 0 78%, #e8eadf 78% 100%);
+      border-radius: 999px;
+      position: relative
+    }
+
+    .circle-progress:before {
+      content: "";
+      position: absolute;
+      inset: 18px;
+      background: #fff;
+      border-radius: 999px;
+      box-shadow: inset 0 0 0 1px #eef0e7
+    }
+
+    .circle-progress:after {
+      content: "";
+      position: absolute;
+      inset: 52px;
+      background: var(--cream);
+      border-radius: 999px
+    }
+
+    .image-cover {
+      background-size: cover;
+      background-position: center
+    }
+
+    .pattern {
+      background-color: var(--cream);
+      background-image: radial-gradient(rgba(0, 61, 50, .08) 1px, transparent 1px);
+      background-size: 24px 24px
+    }
+
+    .footer-grid {
+      background-image: radial-gradient(circle at 88% 12%, rgba(201, 244, 106, .25), transparent 22%), radial-gradient(circle at 4% 84%, rgba(201, 244, 106, .14), transparent 19%)
+    }
+
+    .nav-link {
+      font-size: .82rem;
+      font-weight: 800;
+      color: rgba(255, 255, 255, .84);
+      transition: .2s
+    }
+
+    .nav-link:hover {
+      color: #fff
+    }
+
+    .nav-open {
+      display: flex !important
+    }
+
+    .marquee {
+      animation: marquee 22s linear infinite
+    }
+
+    @keyframes marquee {
+      from {
+        transform: translateX(0)
+      }
+
+      to {
+        transform: translateX(-50%)
+      }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: .7s ease
+    }
+
+    .reveal.show {
+      opacity: 1;
+      transform: translateY(0)
+    }
+
+    .stack-text {
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      letter-spacing: .1em;
+      color: #eee7da;
+      font-size: 3.5rem;
+      font-weight: 900;
+      line-height: 1;
+      position: absolute;
+      left: -.4rem;
+      bottom: 1.2rem;
+      z-index: 0
+    }
+
+    @media(max-width:1024px) {
+      .stack-text {
+        display: none
+      }
+
+      .hero-bg {
+        background-position: center right
+      }
+
+      .desktop-nav {
+        display: none
+      }
+
+      .mobile-menu {
+        display: none;
+        position: absolute;
+        left: 16px;
+        right: 16px;
+        top: 96px;
+        z-index: 60;
+        flex-direction: column;
+        background: #073a31;
+        border: 1px solid rgba(255, 255, 255, .12);
+        border-radius: 20px;
+        padding: 18px
+      }
+
+      .mobile-menu a {
+        padding: 10px 0
+      }
+    }
+
+
+    /* responsive-nav-guard */
+    @media (max-width: 1535px) {
+      .desktop-actions {
+        display: none !important;
+      }
+    }
+
+    @media (max-width: 1279px) {
+
+      .desktop-nav,
+      .desktop-actions,
+      .nav-links,
+      .nav-actions {
+        display: none !important;
+      }
+
+      #menuButton,
+      #menuBtn {
+        display: grid !important;
+      }
+    }
+
+    @media (min-width: 1280px) {
+
+      #menuButton,
+      #menuBtn {
+        display: none !important;
+      }
+    }
+
+    /* improved-navbar */
+    .th-topbar {
+      background:
+        linear-gradient(90deg, rgba(201, 244, 106, .08), transparent 55%),
+        #002d25;
+      color: rgba(255, 255, 255, .76);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .th-topbar-inner {
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-block: 8px;
+    }
+
+    .th-topbar-left,
+    .th-topbar-right {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .th-topbar span,
+    .th-topbar a {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .th-topbar i {
+      width: 14px;
+      height: 14px;
+      color: var(--lime);
+    }
+
+    .th-topbar-right span {
+      color: #d9ff83;
+      text-transform: uppercase;
+      letter-spacing: .06em;
+      font-size: 11px;
+    }
+
+    .th-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      border-bottom: 1px solid rgba(232, 235, 227, .82);
+      background: rgba(255, 255, 255, .96);
+      backdrop-filter: blur(18px);
+      transition: box-shadow .25s ease, background .25s ease;
+    }
+
+    .th-header.is-scrolled {
+      box-shadow: 0 20px 46px rgba(0, 61, 50, .13);
+    }
+
+    .th-nav-inner {
+      min-height: 82px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 22px;
+    }
+
+    .th-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex: 0 0 auto;
+      color: var(--green);
+    }
+
+    .th-brand-mark {
+      width: 44px;
+      height: 44px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--lime);
+      color: #073a31;
+      box-shadow: 0 14px 30px rgba(201, 244, 106, .28);
+    }
+
+    .th-brand-mark i {
+      width: 21px;
+      height: 21px;
+    }
+
+    .th-brand-text {
+      color: var(--green);
+      font-size: 22px;
+      font-weight: 900;
+      letter-spacing: -.045em;
+      white-space: nowrap;
+    }
+
+    .th-desktop-nav {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: clamp(14px, 1.8vw, 26px);
+      flex: 1 1 auto;
+    }
+
+    .th-nav-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      border: 0;
+      background: transparent;
+      padding: 0;
+      color: #14251f;
+      font-size: 13px;
+      font-weight: 900;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+
+    .th-nav-link i {
+      width: 13px;
+      height: 13px;
+      transition: transform .2s ease;
+    }
+
+    .th-nav-link:hover,
+    .th-nav-link.active,
+    .th-dropdown:hover>.th-nav-link,
+    .th-dropdown.is-open>.th-nav-link {
+      color: #75a90f;
+    }
+
+    .th-nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -11px;
+      width: 0;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--lime);
+      transition: width .22s ease;
+    }
+
+    .th-nav-link:hover::after,
+    .th-nav-link.active::after,
+    .th-dropdown:hover>.th-nav-link::after,
+    .th-dropdown.is-open>.th-nav-link::after {
+      width: 100%;
+    }
+
+    .th-dropdown:hover>.th-nav-link i,
+    .th-dropdown.is-open>.th-nav-link i {
+      transform: rotate(180deg);
+    }
+
+    .th-dropdown {
+      position: relative;
+    }
+
+    .th-dropdown-panel {
+      position: absolute;
+      top: calc(100% + 22px);
+      left: 50%;
+      width: max-content;
+      min-width: 248px;
+      padding: 12px;
+      border: 1px solid #e8ebe3;
+      border-radius: 16px;
+      background: #fff;
+      box-shadow: 0 26px 70px rgba(0, 61, 50, .16);
+      transform: translate(-50%, 12px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
+    }
+
+    .th-dropdown-panel::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: -7px;
+      width: 14px;
+      height: 14px;
+      background: #fff;
+      border-left: 1px solid #e8ebe3;
+      border-top: 1px solid #e8ebe3;
+      transform: translateX(-50%) rotate(45deg);
+    }
+
+    .th-dropdown:hover .th-dropdown-panel,
+    .th-dropdown:focus-within .th-dropdown-panel,
+    .th-dropdown.is-open .th-dropdown-panel {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translate(-50%, 0);
+    }
+
+    .th-dropdown-panel a {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 44px;
+      padding: 0 12px;
+      border-radius: 11px;
+      color: #33443c;
+      font-size: 14px;
+      font-weight: 800;
+    }
+
+    .th-dropdown-panel a:hover {
+      background: #f3f4ee;
+      color: var(--green);
+      transform: translateX(3px);
+    }
+
+    .th-dropdown-panel i {
+      width: 18px;
+      height: 18px;
+      color: #8fbd21;
+      flex: 0 0 auto;
+    }
+
+    .th-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex: 0 0 auto;
+    }
+
+    .th-cta,
+    .th-mobile-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 22px;
+      border-radius: 999px;
+      background: var(--green);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 900;
+      box-shadow: 0 16px 28px rgba(0, 61, 50, .14);
+    }
+
+    .th-cta:hover,
+    .th-mobile-cta:hover {
+      transform: translateY(-2px);
+      background: #002e27;
+      box-shadow: 0 20px 35px rgba(0, 61, 50, .2);
+    }
+
+    .th-menu-btn {
+      width: 46px;
+      height: 46px;
+      display: none;
+      place-items: center;
+      gap: 4px;
+      padding: 12px;
+      border: 1px solid #e8ebe3;
+      border-radius: 999px;
+      background: #fff;
+      color: var(--green);
+    }
+
+    .th-menu-btn span {
+      display: block;
+      width: 18px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--green);
+      transition: transform .2s ease, opacity .2s ease;
+    }
+
+    .th-menu-btn.is-open span:nth-child(1) {
+      transform: translateY(6px) rotate(45deg);
+    }
+
+    .th-menu-btn.is-open span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .th-menu-btn.is-open span:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg);
+    }
+
+    .th-mobile-menu {
+      max-height: 0;
+      overflow: hidden;
+      border-top: 1px solid transparent;
+      background: #fff;
+      transition: max-height .28s ease, border-color .28s ease;
+    }
+
+    .th-mobile-menu.nav-open,
+    .th-mobile-menu.is-open {
+      max-height: 86vh;
+      overflow-y: auto;
+      border-color: #e8ebe3;
+    }
+
+    .th-mobile-inner {
+      display: grid;
+      gap: 8px;
+      padding-block: 16px 22px;
+    }
+
+    .th-mobile-menu a,
+    .th-mobile-menu summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      border-radius: 10px;
+      padding: 0 14px;
+      color: var(--green);
+      font-size: 14px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .th-mobile-menu a:hover,
+    .th-mobile-menu summary:hover {
+      background: #f3f4ee;
+      color: #75a90f;
+    }
+
+    .th-mobile-menu details[open] {
+      background: #f8f9f2;
+      border-radius: 10px;
+    }
+
+    .th-mobile-menu details a {
+      min-height: 38px;
+      margin-left: 12px;
+      color: #52615b;
+      font-weight: 800;
+    }
+
+    .th-mobile-cta {
+      margin-top: 8px;
+      color: #fff !important;
+    }
+
+    /* override old navbar rules */
+    .nav-link {
+      color: inherit;
+    }
+
+    .nav-link:hover {
+      color: inherit;
+    }
+
+    @media (max-width: 1280px) {
+      .th-desktop-nav {
+        gap: 14px;
+      }
+
+      .th-brand-text {
+        font-size: 20px;
+      }
+    }
+
+    @media (max-width: 1120px) {
+
+      .th-desktop-nav,
+      .th-cta {
+        display: none;
+      }
+
+      .th-menu-btn {
+        display: grid;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .th-topbar {
+        display: none;
+      }
+
+      .th-nav-inner {
+        min-height: 74px;
+      }
+
+      .th-header {
+        top: 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .th-brand-text {
+        font-size: 19px;
+      }
+
+      .th-brand-mark {
+        width: 40px;
+        height: 40px;
+      }
+    }
+
+
+    /* green-navbar-version */
+    .th-topbar {
+      background: #002d25 !important;
+    }
+
+    .th-header {
+      position: sticky !important;
+      top: 0 !important;
+      z-index: 100 !important;
+      background:
+        linear-gradient(90deg, rgba(0, 45, 37, .98), rgba(6, 48, 42, .94)),
+        #002d25 !important;
+      border-bottom: 1px solid rgba(255, 255, 255, .10) !important;
+      color: #fff !important;
+      box-shadow: none;
+    }
+
+    .th-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 75% 20%, rgba(201, 244, 106, .10), transparent 22%),
+        linear-gradient(90deg, transparent, rgba(255, 255, 255, .04), transparent);
+      opacity: .85;
+    }
+
+    .th-header.is-scrolled {
+      background: rgba(0, 45, 37, .98) !important;
+      box-shadow: 0 20px 45px rgba(0, 32, 26, .24) !important;
+    }
+
+    .th-nav-inner {
+      position: relative;
+      z-index: 2;
+      min-height: 82px;
+    }
+
+    .th-brand {
+      color: #fff !important;
+    }
+
+    .th-brand-mark {
+      background: transparent !important;
+      color: var(--lime) !important;
+      box-shadow: none !important;
+      border: 0 !important;
+    }
+
+    .th-brand-mark::before,
+    .th-brand-mark::after {
+      content: "";
+      position: absolute;
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      border: 5px solid var(--lime);
+    }
+
+    .th-brand-mark::before {
+      left: 0;
+      top: 0;
+    }
+
+    .th-brand-mark::after {
+      right: 0;
+      bottom: 0;
+      border-color: rgba(255, 255, 255, .92);
+    }
+
+    .th-brand-mark i {
+      display: none;
+    }
+
+    .th-brand-text {
+      color: #ffffff !important;
+      font-size: 29px;
+      letter-spacing: -.045em;
+    }
+
+    .th-brand-text::after {
+      content: "";
+    }
+
+    .th-search {
+      min-width: 210px;
+      max-width: 270px;
+      flex: 0 1 250px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      height: 42px;
+      padding: 0 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, .10);
+      background: rgba(255, 255, 255, .055);
+      color: rgba(255, 255, 255, .82);
+    }
+
+    .th-search i {
+      width: 18px;
+      height: 18px;
+      color: rgba(255, 255, 255, .86);
+      flex: 0 0 auto;
+    }
+
+    .th-search input {
+      width: 100%;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .th-search input::placeholder {
+      color: rgba(255, 255, 255, .52);
+    }
+
+    .th-search:focus-within {
+      border-color: rgba(201, 244, 106, .55);
+      box-shadow: 0 0 0 4px rgba(201, 244, 106, .10);
+    }
+
+    .th-desktop-nav {
+      gap: clamp(18px, 2vw, 30px);
+    }
+
+    .th-nav-link {
+      color: rgba(255, 255, 255, .88) !important;
+      font-size: 15px;
+      letter-spacing: -.02em;
+    }
+
+    .th-nav-link:hover,
+    .th-nav-link.active,
+    .th-dropdown:hover>.th-nav-link,
+    .th-dropdown.is-open>.th-nav-link {
+      color: #ffffff !important;
+    }
+
+    .th-nav-link::after {
+      background: var(--lime) !important;
+      bottom: -13px;
+    }
+
+    .th-dropdown-panel {
+      background: #ffffff !important;
+      border-color: rgba(232, 235, 227, .9) !important;
+      box-shadow: 0 28px 70px rgba(0, 32, 26, .22) !important;
+    }
+
+    .th-actions {
+      border-left: 1px solid rgba(255, 255, 255, .12);
+      padding-left: 20px;
+    }
+
+    .th-cta {
+      position: relative;
+      min-height: 50px;
+      padding: 0 24px 0 64px;
+      background: transparent !important;
+      color: #fff !important;
+      box-shadow: none !important;
+      border-radius: 0;
+      font-size: 16px;
+      letter-spacing: -.02em;
+    }
+
+    .th-cta::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 16px 34px rgba(201, 244, 106, .25);
+    }
+
+    .th-cta::after {
+      content: "☰";
+      position: absolute;
+      left: 17px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #073a31;
+      font-size: 19px;
+      line-height: 1;
+      font-weight: 900;
+    }
+
+    .th-cta:hover {
+      transform: translateY(-2px);
+      color: var(--lime) !important;
+    }
+
+    .th-menu-btn {
+      border-color: rgba(255, 255, 255, .16) !important;
+      background: rgba(255, 255, 255, .08) !important;
+    }
+
+    .th-menu-btn span {
+      background: #fff !important;
+    }
+
+    .th-mobile-menu {
+      background: #003d32 !important;
+      border-color: rgba(255, 255, 255, .12) !important;
+    }
+
+    .th-mobile-menu a,
+    .th-mobile-menu summary {
+      color: rgba(255, 255, 255, .9) !important;
+    }
+
+    .th-mobile-menu a:hover,
+    .th-mobile-menu summary:hover,
+    .th-mobile-menu details[open] {
+      background: rgba(255, 255, 255, .08) !important;
+      color: #fff !important;
+    }
+
+    .th-mobile-menu details a {
+      color: rgba(255, 255, 255, .68) !important;
+    }
+
+    .th-mobile-cta {
+      background: var(--lime) !important;
+      color: #073a31 !important;
+    }
+
+    @media (max-width: 1320px) {
+      .th-search {
+        display: none;
+      }
+    }
+
+    @media (max-width: 1120px) {
+      .th-actions {
+        border-left: 0;
+        padding-left: 0;
+      }
+
+      .th-nav-inner {
+        min-height: 76px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .th-brand-text {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Improved Top Bar -->
+  <div class="th-topbar">
+    <div class="container-x th-topbar-inner">
+      <div class="th-topbar-left">
+        <span><i data-lucide="mail"></i> info@tech-hub.tech</span>
+        <span><i data-lucide="phone"></i> 02 25165746</span>
+        <span><i data-lucide="map-pin"></i> Cairo, Egypt - UAE Branch</span>
+      </div>
+
+      <div class="th-topbar-right">
+        <a href="#" aria-label="Share profile"><i data-lucide="share-2"></i></a>
+        <a href="#" aria-label="Updates feed"><i data-lucide="rss"></i></a>
+        <span>IBM Platinum Partner</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Improved Header -->
+  <header id="siteHeader" class="th-header">
+    <div class="container-x th-nav-inner">
+      <a href="index.html" class="th-brand" aria-label="Tech Hub home">
+        <span class="th-brand-mark"><i data-lucide="cpu"></i></span>
+        <span class="th-brand-text">Tech Hub</span>
+      </a>
+
+      <form class="th-search" role="search" aria-label="Site search">
+        <i data-lucide="search"></i>
+        <input type="search" placeholder="Search..." aria-label="Search">
+      </form>
+
+      <nav class="th-desktop-nav" aria-label="Main navigation">
+        <a class="th-nav-link" href="index.html">Home</a>
+        <a class="th-nav-link" href="about.html">About</a>
+
+        <div class="th-dropdown">
+          <button class="th-nav-link th-dropdown-trigger" type="button" aria-expanded="false">
+            Solutions <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="th-dropdown-panel">
+            <a href="solutions.html"><i data-lucide="workflow"></i><span>All Solutions</span></a>
+            <a href="solutions.html#courier"><i data-lucide="package-check"></i><span>Courier Management</span></a>
+            <a href="solutions.html#p2p"><i data-lucide="file-check-2"></i><span>Procure to Pay</span></a>
+            <a href="solutions.html#integration"><i data-lucide="git-branch"></i><span>Enterprise Integration</span></a>
+          </div>
+        </div>
+
+        <div class="th-dropdown">
+          <button class="th-nav-link th-dropdown-trigger" type="button" aria-expanded="false">
+            Services <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="th-dropdown-panel">
+            <a href="services.html"><i data-lucide="headphones"></i><span>All Services</span></a>
+            <a href="services.html#consulting"><i data-lucide="presentation"></i><span>IT Consulting</span></a>
+            <a href="services.html#cloud"><i data-lucide="cloud-cog"></i><span>Cloud Infrastructure</span></a>
+            <a href="services.html#outsourcing"><i data-lucide="users-round"></i><span>Outsourcing</span></a>
+          </div>
+        </div>
+
+        <div class="th-dropdown">
+          <button class="th-nav-link th-dropdown-trigger" type="button" aria-expanded="false">
+            Technologies <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="th-dropdown-panel">
+            <a href="technologies.html"><i data-lucide="brain-circuit"></i><span>Technologies & AI</span></a>
+            <a href="technologies.html#data"><i data-lucide="bar-chart-3"></i><span>Data & Analytics</span></a>
+            <a href="technologies.html#ai"><i data-lucide="bot"></i><span>AI Solutions</span></a>
+            <a href="technologies.html#automation"><i data-lucide="workflow"></i><span>Automation</span></a>
+          </div>
+        </div>
+
+        <a class="th-nav-link" href="industries.html">Industries</a>
+
+        <div class="th-dropdown">
+          <button class="th-nav-link th-dropdown-trigger" type="button" aria-expanded="false">
+            Resources <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="th-dropdown-panel">
+            <a href="portfolio.html"><i data-lucide="layout-template"></i><span>Portfolio</span></a>
+            <a href="insights.html"><i data-lucide="newspaper"></i><span>Insights</span></a>
+            <a href="careers.html"><i data-lucide="briefcase-business"></i><span>Careers</span></a>
+          </div>
+        </div>
+
+        <a class="th-nav-link" href="contact.html">Contact</a>
+      </nav>
+
+      <div class="th-actions">
+        <a href="contact.html" class="th-cta">Get Started</a>
+        <button id="menuBtn" class="th-menu-btn" type="button" aria-label="Open menu" aria-controls="mobileMenu"
+          aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobileMenu" class="th-mobile-menu" aria-label="Mobile navigation">
+      <div class="container-x th-mobile-inner">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+
+        <details>
+          <summary>Solutions</summary>
+          <a href="solutions.html">All Solutions</a>
+          <a href="solutions.html#courier">Courier Management</a>
+          <a href="solutions.html#p2p">Procure to Pay</a>
+          <a href="solutions.html#integration">Enterprise Integration</a>
+        </details>
+
+        <details>
+          <summary>Services</summary>
+          <a href="services.html">All Services</a>
+          <a href="services.html#consulting">IT Consulting</a>
+          <a href="services.html#cloud">Cloud Infrastructure</a>
+          <a href="services.html#outsourcing">Outsourcing</a>
+        </details>
+
+        <details>
+          <summary>Technologies</summary>
+          <a href="technologies.html">Technologies & AI</a>
+          <a href="technologies.html#data">Data & Analytics</a>
+          <a href="technologies.html#ai">AI Solutions</a>
+          <a href="technologies.html#automation">Automation</a>
+        </details>
+
+        <a href="industries.html">Industries</a>
+
+        <details>
+          <summary>Resources</summary>
+          <a href="portfolio.html">Portfolio</a>
+          <a href="insights.html">Insights</a>
+          <a href="careers.html">Careers</a>
+        </details>
+
+        <a href="contact.html">Contact</a>
+        <a href="contact.html" class="th-mobile-cta">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero-bg relative min-h-[760px] overflow-hidden pt-[128px] text-white">
+      <div class="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#003d32]/60 to-transparent"></div>
+      <div class="container-x relative z-10 grid min-h-[620px] items-center py-16 lg:grid-cols-[1.03fr_.97fr]">
+        <div class="max-w-[700px] reveal">
+          <span class="pill"><i data-lucide="sparkles" class="h-3.5 w-3.5"></i> IBM Platinum Partner</span>
+          <h1 class="mt-5 text-[clamp(3.1rem,7vw,6.8rem)] font-black leading-[.9] tracking-[-.085em]">AI, Integration
+            and Cloud Solutions for Enterprise Growth</h1>
+          <p class="mt-7 max-w-xl text-base leading-8 text-white/72">TECH-HUB is a certified IBM Platinum Partner in
+            Egypt and Red Hat Advanced Business Partner helping enterprises modernize operations through AI, cloud,
+            application integration, automation, managed services, and outsourcing.</p>
+          <div class="mt-9 flex flex-wrap items-center gap-4">
+            <a class="btn-light" href="solutions.html">Explore Solutions <i data-lucide="arrow-up-right"
+                class="h-4 w-4"></i></a>
+            <a class="btn-white bg-white/10 text-white ring-1 ring-white/18 backdrop-blur" href="contact.html">Schedule
+              a Meeting</a>
+          </div>
+        </div>
+
+        <div class="hidden lg:block"></div>
+      </div>
+    </section>
+
+    <!-- About Preview -->
+    <section id="highlights" class="bg-white py-20 lg:py-28">
+      <div class="container-x grid items-start gap-12 lg:grid-cols-[.88fr_1.12fr]">
+        <div class="reveal">
+          <span class="mini-title">About Us</span>
+          <h2 class="mt-4 max-w-lg text-[clamp(2rem,4vw,4.9rem)] font-black leading-[.92] tracking-[-.075em]">Digital
+            transformation expertise for Egypt, MEA, and GCC markets.</h2>
+          <a class="btn-main mt-8" href="about.html">Discover More <i data-lucide="arrow-right" class="h-4 w-4"></i></a>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-[.8fr_1.2fr]">
+          <div class="space-y-6 reveal">
+            <div class="soft-card p-7">
+              <i data-lucide="target" class="h-10 w-10 text-[#003d32]"></i>
+              <h3 class="mt-5 text-xl font-black">Consult, Implement & Support</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">We combine consulting, implementation, managed services,
+                training, support, and outsourcing into practical enterprise technology programs.</p>
+            </div>
+            <div class="soft-card overflow-hidden">
+              <div class="h-52 image-cover"
+                style="background-image:url('https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=80')">
+              </div>
+            </div>
+          </div>
+
+          <div class="space-y-6 reveal">
+            <div class="h-[430px] rounded-[1.2rem] bg-cover bg-center shadow-2xl shadow-black/10"
+              style="background-image:url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85')">
+            </div>
+            <div class="dark-card -mt-24 ml-auto max-w-xs p-7 shadow-2xl shadow-[#003d32]/20">
+              <span class="grid h-12 w-12 place-items-center rounded-full bg-lime-300 text-[#003d32]"><i
+                  data-lucide="award" class="h-5 w-5"></i></span>
+              <h3 class="mt-5 text-2xl font-black">IBM Platinum</h3>
+              <p class="mt-2 text-sm leading-6 text-white/68">Highest-level IBM partner recognition for trusted
+                enterprise-grade IBM solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats -->
+    <section id="featured-partners" class="pattern py-20 lg:py-28">
+      <div class="container-x grid items-center gap-12 lg:grid-cols-[.9fr_1.1fr]">
+        <div class="relative mx-auto h-[360px] w-[360px] max-w-full reveal">
+          <div class="circle-progress h-full w-full"></div>
+          <div class="absolute inset-0 grid place-items-center text-center">
+            <div>
+              <p class="text-5xl font-black text-[#003d32]">IBM</p>
+              <p class="mt-2 text-xs font-black uppercase tracking-[.16em] text-slate-500">Platinum Partner</p>
+            </div>
+          </div>
+        </div>
+        <div class="reveal">
+          <span class="mini-title">Credibility Snapshot</span>
+          <h2 class="mt-4 section-title max-w-3xl">Certified partnerships and practical delivery depth.</h2>
+          <div class="mt-10 divide-y divide-[#ddd8c9]">
+            <div class="flex items-center justify-between py-5">
+              <div class="flex items-center gap-4"><span
+                  class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-[#003d32]"><i
+                    data-lucide="workflow" class="h-5 w-5"></i></span><span class="font-bold">Automation workflows
+                  activated</span></div>
+              <strong class="text-2xl font-black">AI + Automation</strong>
+            </div>
+            <div class="flex items-center justify-between py-5">
+              <div class="flex items-center gap-4"><span
+                  class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-[#003d32]"><i
+                    data-lucide="users" class="h-5 w-5"></i></span><span class="font-bold">Resources deployed</span>
+              </div>
+              <strong class="text-2xl font-black"><span data-counter="500" data-suffix="+">0+</span></strong>
+            </div>
+            <div class="flex items-center justify-between py-5">
+              <div class="flex items-center gap-4"><span
+                  class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-[#003d32]"><i
+                    data-lucide="building-2" class="h-5 w-5"></i></span><span class="font-bold">Industry sectors
+                  served</span></div>
+              <strong class="text-2xl font-black">MEA + GCC</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="key-service-highlights" class="bg-white py-20 lg:py-28">
+      <div class="container-x relative">
+        <span class="stack-text">TECH HUB</span>
+        <div class="relative z-10 grid gap-10 lg:grid-cols-[.85fr_1.15fr]">
+          <div class="reveal">
+            <span class="mini-title">Our Services</span>
+            <h2 class="mt-4 section-title">IBM, cloud, AI, and managed services for modern enterprises.</h2>
+            <p class="mt-6 max-w-lg leading-8 text-slate-600">From strategy to managed operations, Tech Hub delivers the
+              technology capabilities enterprises need to integrate systems, automate work, and modernize securely.</p>
+            <a class="btn-main mt-8" href="services.html">View All Services</a>
+          </div>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <article class="soft-card p-7 reveal"><i data-lucide="cloud" class="h-8 w-8 text-[#003d32]"></i>
+              <h3 class="mt-5 text-xl font-black">Cloud Infrastructure</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Cloud readiness, migration, hosting foundations,
+                resilience, and modernization.</p><a href="services.html#cloud"
+                class="mt-6 inline-flex text-xs font-black text-[#003d32]">Learn More -></a>
+            </article>
+            <article class="soft-card p-7 reveal"><i data-lucide="bot" class="h-8 w-8 text-[#003d32]"></i>
+              <h3 class="mt-5 text-xl font-black">AI & Data Solutions</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Business analytics, data engineering, AI use cases, and
+                intelligent operations.</p><a href="technologies-ai.html#ai"
+                class="mt-6 inline-flex text-xs font-black text-[#003d32]">Learn More -></a>
+            </article>
+            <article class="soft-card p-7 reveal"><i data-lucide="briefcase-business"
+                class="h-8 w-8 text-[#003d32]"></i>
+              <h3 class="mt-5 text-xl font-black">IT Outsourcing</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Resource deployment, team management, service continuity,
+                and reporting.</p><a href="services.html#outsourcing"
+                class="mt-6 inline-flex text-xs font-black text-[#003d32]">Learn More -></a>
+            </article>
+            <article class="soft-card p-7 reveal"><i data-lucide="git-branch" class="h-8 w-8 text-[#003d32]"></i>
+              <h3 class="mt-5 text-xl font-black">IBM WebMethods Integration</h3>
+              <p class="mt-3 text-sm leading-7 text-slate-600">Application integration, APIs, middleware, and connected
+                workflow orchestration.</p><a href="solutions.html#integration"
+                class="mt-6 inline-flex text-xs font-black text-[#003d32]">Learn More -></a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dark Feature / Video -->
+    <section class="bg-[#003d32] py-20 text-white lg:py-28">
+      <div class="container-x">
+        <div class="mx-auto max-w-xl text-center reveal">
+          <span class="pill">How We Work</span>
+        </div>
+        <div class="mt-10 overflow-hidden rounded-[1.4rem] shadow-2xl shadow-black/25 reveal">
+          <div class="relative min-h-[430px] bg-cover bg-center"
+            style="background-image:linear-gradient(rgba(0,0,0,.12),rgba(0,0,0,.12)),url('https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1500&q=85')">
+            <button
+              class="absolute left-1/2 top-1/2 grid h-24 w-24 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-[#003d32] shadow-2xl"
+              aria-label="Play video"><i data-lucide="play" class="ml-1 h-9 w-9 fill-current"></i></button>
+          </div>
+        </div>
+        <div class="mt-8 grid gap-8 lg:grid-cols-[.9fr_1.1fr]">
+          <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 reveal">
+            <span
+              class="rounded-full border border-white/12 px-4 py-3 text-center text-xs font-black text-white/78">Consulting</span>
+            <span
+              class="rounded-full border border-white/12 px-4 py-3 text-center text-xs font-black text-white/78">Cloud</span>
+            <span
+              class="rounded-full border border-white/12 px-4 py-3 text-center text-xs font-black text-white/78">AI</span>
+            <span
+              class="rounded-full border border-white/12 px-4 py-3 text-center text-xs font-black text-white/78">Automation</span>
+            <span
+              class="rounded-full border border-white/12 px-4 py-3 text-center text-xs font-black text-white/78">Support</span>
+            <span
+              class="rounded-full border border-white/12 px-4 py-3 text-center text-xs font-black text-white/78">Outsourcing</span>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2 reveal">
+            <div class="border-l border-lime-300/60 pl-5">
+              <h3 class="text-xl font-black">Strategy and execution</h3>
+              <p class="mt-3 text-sm leading-7 text-white/64">Roadmaps, solution design, technical governance, and
+                implementation support.</p>
+            </div>
+            <div class="border-l border-lime-300/60 pl-5">
+              <h3 class="text-xl font-black">Managed delivery</h3>
+              <p class="mt-3 text-sm leading-7 text-white/64">Resources, operations, reporting, and continuous service
+                improvement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="bg-white py-20 lg:py-28">
+      <div class="container-x grid gap-12 lg:grid-cols-[.82fr_1.18fr]">
+        <div class="relative reveal">
+          <span class="mini-title">Why Choose Us</span>
+          <h2 class="mt-4 section-title">Discover the benefits</h2>
+          <p class="mt-6 max-w-sm leading-8 text-slate-600">A delivery partner focused on stability, security,
+            scalability, and measurable operational progress.</p>
+          <span class="stack-text !left-auto !right-8 !bottom-0">CLIENT</span>
+        </div>
+        <div class="grid gap-5 sm:grid-cols-2">
+          <article class="soft-card p-7 reveal"><span
+              class="grid h-12 w-12 place-items-center rounded-full bg-[#eef8cb] text-[#003d32]"><i
+                data-lucide="shield-check" class="h-5 w-5"></i></span>
+            <h3 class="mt-6 text-xl font-black">Secure Delivery</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Security-aware delivery practices for sensitive enterprise
+              environments.</p>
+          </article>
+          <article class="soft-card p-7 reveal"><span
+              class="grid h-12 w-12 place-items-center rounded-full bg-[#eef8cb] text-[#003d32]"><i data-lucide="gauge"
+                class="h-5 w-5"></i></span>
+            <h3 class="mt-6 text-xl font-black">Scalable Operations</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Support models that scale across departments, locations,
+              and workloads.</p>
+          </article>
+          <article class="soft-card p-7 reveal"><span
+              class="grid h-12 w-12 place-items-center rounded-full bg-[#eef8cb] text-[#003d32]"><i
+                data-lucide="clipboard-check" class="h-5 w-5"></i></span>
+            <h3 class="mt-6 text-xl font-black">Governance First</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Clear documentation, reporting, delivery checkpoints, and
+              accountability.</p>
+          </article>
+          <article class="soft-card p-7 reveal"><span
+              class="grid h-12 w-12 place-items-center rounded-full bg-[#eef8cb] text-[#003d32]"><i
+                data-lucide="line-chart" class="h-5 w-5"></i></span>
+            <h3 class="mt-6 text-xl font-black">Business Impact</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Technology improvements mapped to operational outcomes and
+              KPIs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section id="quick-links" class="pattern py-20 lg:py-28">
+      <div class="container-x">
+        <div class="mx-auto max-w-2xl text-center reveal">
+          <span class="mini-title">Our Process</span>
+          <h2 class="mt-4 section-title">A simple path from idea to impact</h2>
+        </div>
+        <div class="mt-14 grid gap-5 md:grid-cols-4">
+          <article class="soft-card p-7 text-center reveal">
+            <p
+              class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[#003d32] text-sm font-black text-white">
+              01</p>
+            <h3 class="mt-6 text-xl font-black">Discovery</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Understand systems, goals, users, and constraints.</p>
+          </article>
+          <article class="soft-card p-7 text-center reveal">
+            <p
+              class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[#003d32] text-sm font-black text-white">
+              02</p>
+            <h3 class="mt-6 text-xl font-black">Solution Design</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Define architecture, scope, roadmap, and team model.</p>
+          </article>
+          <article class="soft-card p-7 text-center reveal">
+            <p
+              class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[#003d32] text-sm font-black text-white">
+              03</p>
+            <h3 class="mt-6 text-xl font-black">Implementation</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Build, integrate, test, deploy, and manage adoption.</p>
+          </article>
+          <article class="soft-card p-7 text-center reveal">
+            <p
+              class="mx-auto grid h-14 w-14 place-items-center rounded-full bg-[#003d32] text-sm font-black text-white">
+              04</p>
+            <h3 class="mt-6 text-xl font-black">Support</h3>
+            <p class="mt-3 text-sm leading-7 text-slate-600">Monitor, report, improve, and scale continuously.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section class="bg-white py-20 lg:py-28">
+      <div class="container-x">
+        <div class="mb-10 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+          <div class="reveal"><span class="mini-title">Case Studies</span>
+            <h2 class="mt-4 section-title">Cases we are proud of</h2>
+          </div>
+          <a class="btn-main reveal" href="insights.html#case-studies">All Cases</a>
+        </div>
+        <div class="grid gap-5 lg:grid-cols-2">
+          <article class="group relative min-h-[410px] overflow-hidden rounded-[1.2rem] bg-cover bg-center reveal"
+            style="background-image:url('https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1200&q=85')">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/18 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 right-0 p-7 text-white"><span
+                class="rounded-full bg-white/16 px-3 py-1 text-xs font-black backdrop-blur">Banking</span>
+              <h3 class="mt-4 text-2xl font-black">NBE IBM Aspera Success Story</h3>
+              <p class="mt-2 text-sm text-white/70">Secure high-speed banking data movement across multiple sites with
+                IBM Aspera.</p>
+            </div>
+          </article>
+          <div class="grid gap-5 sm:grid-cols-2">
+            <article class="group relative min-h-[195px] overflow-hidden rounded-[1.2rem] bg-cover bg-center reveal"
+              style="background-image:url('https://images.unsplash.com/photo-1551434678-e076c223a692?auto=format&fit=crop&w=900&q=80')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent"></div>
+              <div class="absolute bottom-0 p-5 text-white">
+                <h3 class="font-black">United Foods Automation</h3>
+                <p class="text-xs text-white/70">IBM Cloud Pak for Business Automation</p>
+              </div>
+            </article>
+            <article class="group relative min-h-[195px] overflow-hidden rounded-[1.2rem] bg-cover bg-center reveal"
+              style="background-image:url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=900&q=80')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent"></div>
+              <div class="absolute bottom-0 p-5 text-white">
+                <h3 class="font-black">Red Hat Advanced Partner</h3>
+                <p class="text-xs text-white/70">OpenShift and enterprise infrastructure</p>
+              </div>
+            </article>
+            <article
+              class="group relative min-h-[195px] overflow-hidden rounded-[1.2rem] bg-cover bg-center sm:col-span-2 reveal"
+              style="background-image:url('https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1100&q=80')">
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 to-transparent"></div>
+              <div class="absolute bottom-0 p-5 text-white">
+                <h3 class="font-black">IBM Platinum Partner Certificate</h3>
+                <p class="text-xs text-white/70">Cloud, AI, integration, and analytics capabilities.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonial -->
+    <section id="clients-showcase" class="pattern py-20 lg:py-28">
+      <div class="container-x">
+        <div class="mx-auto max-w-4xl soft-card p-8 md:p-12 reveal">
+          <div class="grid gap-8 md:grid-cols-[.28fr_.72fr] md:items-center">
+            <div class="rounded-[1rem] bg-[#003d32] p-7 text-white">
+              <p class="text-4xl font-black">4.9</p>
+              <p class="mt-2 text-xs font-bold text-white/60">Client Rating</p>
+              <div class="mt-5 h-24 w-24 rounded-full bg-cover bg-center ring-4 ring-white/14"
+                style="background-image:url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80')">
+              </div>
+            </div>
+            <div>
+              <i data-lucide="quote" class="h-10 w-10 text-[#003d32]"></i>
+              <blockquote class="mt-5 text-2xl font-bold leading-snug tracking-[-.03em] text-slate-900">"After a
+                successful PoC, United Foods streamlined workflows with IBM Cloud Pak for Business Automation and worked
+                with TECH HUB to create a performance dashboard."</blockquote>
+              <div class="mt-7"><strong>United Foods</strong>
+                <p class="text-sm text-slate-500">Customer success story with IBM and TECH HUB</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog -->
+    <section id="latest-news" class="bg-white py-20 lg:py-28">
+      <div class="container-x">
+        <div class="mb-10 flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
+          <div class="reveal"><span class="mini-title">Latest News</span>
+            <h2 class="mt-4 section-title">Insights for your next move</h2>
+          </div>
+          <a class="btn-main reveal" href="insights.html#blog">All Articles</a>
+        </div>
+        <div class="space-y-5">
+          <article
+            class="grid gap-5 border-b border-slate-200 pb-5 md:grid-cols-[.12fr_1fr_.26fr] md:items-center reveal">
+            <span
+              class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-sm font-black text-[#003d32]">01</span>
+            <div>
+              <p class="text-xs font-black uppercase tracking-[.1em] text-slate-500">IBM Partnership</p>
+              <h3 class="mt-2 text-2xl font-black tracking-[-.04em]">IBM Platinum Partner Certificate Achieved</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-600">Tech Hub received IBM Platinum Partner recognition for
+                cloud, AI, integration, and analytics expertise.</p>
+            </div>
+            <div class="h-28 rounded-[1rem] bg-cover bg-center"
+              style="background-image:url('https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=500&q=80')">
+            </div>
+          </article>
+          <article
+            class="grid gap-5 border-b border-slate-200 pb-5 md:grid-cols-[.12fr_1fr_.26fr] md:items-center reveal">
+            <span
+              class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-sm font-black text-[#003d32]">02</span>
+            <div>
+              <p class="text-xs font-black uppercase tracking-[.1em] text-slate-500">Red Hat</p>
+              <h3 class="mt-2 text-2xl font-black tracking-[-.04em]">Tech Hub Egypt Achieves Red Hat Advanced Business
+                Partner Status</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-600">A milestone supporting reliable, scalable IT solutions
+                and digital transformation.</p>
+            </div>
+            <div class="h-28 rounded-[1rem] bg-cover bg-center"
+              style="background-image:url('https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=500&q=80')">
+            </div>
+          </article>
+          <article
+            class="grid gap-5 border-b border-slate-200 pb-5 md:grid-cols-[.12fr_1fr_.26fr] md:items-center reveal">
+            <span
+              class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-sm font-black text-[#003d32]">03</span>
+            <div>
+              <p class="text-xs font-black uppercase tracking-[.1em] text-slate-500">Banking</p>
+              <h3 class="mt-2 text-2xl font-black tracking-[-.04em]">National Bank of Egypt IBM Aspera Story</h3>
+              <p class="mt-2 text-sm leading-7 text-slate-600">A financial-sector transformation story focused on speed,
+                security, and reliability for critical data movement.</p>
+            </div>
+            <div class="h-28 rounded-[1rem] bg-cover bg-center"
+              style="background-image:url('https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=500&q=80')">
+            </div>
+          </article>
+        </div>
+        <div class="mt-10 text-center reveal"><a class="btn-main" href="insights.html">Read More</a></div>
+      </div>
+    </section>
+
+    <!-- CTA + Footer -->
+    <section class="footer-grid bg-[#003d32] pt-20 text-white lg:pt-28">
+      <div class="container-x grid gap-10 lg:grid-cols-[.9fr_1.1fr] lg:items-center">
+        <div class="reveal">
+          <span class="pill">Newsletter</span>
+          <h2 class="mt-5 max-w-md text-[clamp(2rem,5vw,4.8rem)] font-black leading-[.94] tracking-[-.075em]">Get
+            industry insight in your inbox</h2>
+          <p class="mt-5 max-w-md leading-8 text-white/65">Receive enterprise technology updates, outsourcing trends,
+            and automation ideas.</p>
+        </div>
+        <form class="soft-card mx-auto w-full max-w-md bg-white p-5 reveal"
+          onsubmit="event.preventDefault(); alert('Thanks for subscribing!')">
+          <label class="text-xs font-black uppercase tracking-[.1em] text-slate-500" for="email">Your email
+            address</label>
+          <input id="email" type="email" required placeholder="email@example.com"
+            class="mt-3 w-full rounded-full border border-slate-200 px-5 py-4 text-sm text-slate-900 outline-none focus:border-[#003d32]" />
+          <button class="btn-main mt-4 w-full" type="submit">Sign Up</button>
+          <p class="mt-3 text-center text-xs text-slate-500">No spam. Enterprise insights only.</p>
+        </form>
+      </div>
+
+      <footer class="container-x mt-16 border-t border-white/10 py-12">
+        <div class="grid gap-10 md:grid-cols-[1.2fr_.8fr_.8fr_.8fr]">
+          <div>
+            <a href="index.html" class="flex items-center gap-3 text-white"><span
+                class="grid h-11 w-11 place-items-center rounded-full bg-lime-300 text-[#073a31]"><i data-lucide="cpu"
+                  class="h-5 w-5"></i></span><span class="text-xl font-black tracking-[-.04em]">Tech Hub</span></a>
+            <p class="mt-5 max-w-sm text-sm leading-7 text-white/58">IBM Platinum Partner in Egypt for consulting,
+              cloud, managed IT, outsourcing, AI, analytics, IBM WebMethods, and enterprise integration.</p>
+            <div class="mt-6 flex items-center gap-3"><a class="grid h-9 w-9 place-items-center rounded-full bg-white/8"
+                href="#"><i data-lucide="share-2" class="h-4 w-4"></i></a><a
+                class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#"><i data-lucide="rss"
+                  class="h-4 w-4"></i></a><a class="grid h-9 w-9 place-items-center rounded-full bg-white/8" href="#"><i
+                  data-lucide="circle-play" class="h-4 w-4"></i></a></div>
+          </div>
+          <div>
+            <h3 class="font-black">Company</h3>
+            <ul class="mt-5 space-y-3 text-sm text-white/58">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="projects.html">Projects</a></li>
+              <li><a href="careers.html">Careers</a></li>
+              <li><a href="insights.html">Insights</a></li>
+              <li><a href="support.html">Support</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-black">Services</h3>
+            <ul class="mt-5 space-y-3 text-sm text-white/58">
+              <li><a href="services.html#consulting">IT Consulting</a></li>
+              <li><a href="services.html#cloud">Cloud Infrastructure</a></li>
+              <li><a href="services.html#managed">Managed IT</a></li>
+              <li><a href="services.html#outsourcing">Outsourcing</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="font-black">Solutions</h3>
+            <ul class="mt-5 space-y-3 text-sm text-white/58">
+              <li><a href="solutions.html#courier">Courier Management</a></li>
+              <li><a href="solutions.html#p2p">Procure to Pay</a></li>
+              <li><a href="technologies-ai.html#ai">AI Solutions</a></li>
+              <li><a href="privacy-policy.html">Privacy Policy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div
+          class="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/45 md:flex-row md:items-center md:justify-between">
+          <p>Copyright 2026 Tech Hub. All rights reserved.</p>
+          <p>Built for Tech Hub enterprise positioning.</p>
+        </div>
+      </footer>
+    </section>
+  </main>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <script>
+    (function () {
+      const header = document.getElementById('siteHeader');
+      const menuBtn = document.getElementById('menuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const dropdowns = document.querySelectorAll('.th-dropdown');
+      const currentPage = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+
+      function closeDropdowns(except) {
+        dropdowns.forEach((dropdown) => {
+          if (dropdown === except) return;
+          dropdown.classList.remove('is-open');
+          dropdown.querySelector('.th-dropdown-trigger')?.setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      function setActiveLinks() {
+        document.querySelectorAll('.th-nav-link[href]').forEach((link) => {
+          const href = link.getAttribute('href').split('#')[0].toLowerCase();
+          if (href === currentPage) link.classList.add('active');
+        });
+
+        document.querySelectorAll('.th-dropdown-panel a').forEach((link) => {
+          const href = link.getAttribute('href').split('#')[0].toLowerCase();
+          if (href === currentPage) {
+            link.closest('.th-dropdown')?.querySelector('.th-nav-link')?.classList.add('active');
+          }
+        });
+      }
+
+      window.addEventListener('scroll', () => {
+        header?.classList.toggle('is-scrolled', window.scrollY > 8);
+      }, { passive: true });
+
+      menuBtn?.addEventListener('click', () => {
+        const isOpen = mobileMenu.classList.toggle('is-open');
+        mobileMenu.classList.toggle('nav-open', isOpen);
+        menuBtn.classList.toggle('is-open', isOpen);
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      dropdowns.forEach((dropdown) => {
+        const trigger = dropdown.querySelector('.th-dropdown-trigger');
+        trigger?.addEventListener('click', (event) => {
+          event.stopPropagation();
+          const isOpen = dropdown.classList.toggle('is-open');
+          trigger.setAttribute('aria-expanded', String(isOpen));
+          closeDropdowns(dropdown);
+        });
+      });
+
+      document.addEventListener('click', () => closeDropdowns());
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          closeDropdowns();
+          mobileMenu?.classList.remove('is-open', 'nav-open');
+          menuBtn?.classList.remove('is-open');
+          menuBtn?.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      setActiveLinks();
+
+      if (window.lucide) lucide.createIcons();
+    })();
+  </script>
+
+  <script>
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach((el) => io.observe(el));
+
+    const counterIO = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const target = Number(el.dataset.counter || '0');
+        const suffix = el.dataset.suffix || '';
+        const duration = 1100;
+        const start = performance.now();
+        const tick = (now) => {
+          const p = Math.min((now - start) / duration, 1);
+          const value = Math.floor(target * (1 - Math.pow(1 - p, 3)));
+          el.textContent = value + suffix;
+          if (p < 1) requestAnimationFrame(tick);
+        };
+        requestAnimationFrame(tick);
+        counterIO.unobserve(el);
+      });
+    }, { threshold: .4 });
+    document.querySelectorAll('[data-counter]').forEach((el) => counterIO.observe(el));
+
+    window.addEventListener('load', () => {
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+  <script src="js/main.js"></script>
+</body>
